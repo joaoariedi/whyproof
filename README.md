@@ -1,1 +1,84 @@
-# whyproof
+# WhyProof
+
+Marketing site for WhyProof, a decision-documentation platform. Plain HTML, CSS, and a few lines of JavaScript. No framework, no backend, no analytics.
+
+The only offer on the site is the pilot program. Sample decisions, hashes, and the org graph are illustrative.
+
+The site is bilingual. English is served at the root. Brazilian Portuguese is a real set of pages at `pt-br/`, not a translation applied in the browser.
+
+## Structure
+
+```
+index.html                 English landing page
+404.html                   English missing-page screen
+pt-br/index.html           Brazilian Portuguese landing page
+pt-br/404.html             Brazilian Portuguese missing-page screen
+site.webmanifest           Name, colors, icons
+robots.txt                 Allows crawling and points at the sitemap
+sitemap.xml                English and pt-BR, with site-relative URLs
+favicon.ico                Browsers request this from the site root
+favicon/                   SVG, ICO, PNG sizes, apple-touch-icon
+logo/                      Horizontal, stacked, mark, and app icon (SVG and PNG)
+assets/css/                fonts.css, base.css, site.css
+assets/fonts/              Subset Sora and Geist Mono (SIL OFL, see OFL.txt)
+assets/js/config.js        The contact address. One line.
+assets/js/site.js          Applies that address and runs the small-screen menu
+assets/og.png              Open Graph / Twitter card image
+src/locales/en.json        English copy
+src/locales/pt-BR.json     Brazilian Portuguese copy
+src/templates/             Shared HTML for the landing page and the 404
+src/build.py               Writes the four pages and sitemap.xml
+.github/workflows/pages.yml
+```
+
+Paths are relative, so the same files work at `https://joaoariedi.github.io/whyproof/` and, later, at a domain root. There is no CNAME file. `hreflang` alternates (`en`, `pt-BR`, `x-default`) use the same relative paths.
+
+## Languages
+
+Copy lives in `src/locales/en.json` and `src/locales/pt-BR.json`. Both files use the same keys. The HTML structure lives once, in `src/templates/`. Product terms stay consistent in Portuguese: a decision paper is a documento de decisão, and the decision score is the nota de decisão.
+
+After editing copy or structure, regenerate the pages:
+
+```bash
+python3 src/build.py
+```
+
+The generated HTML is what gets published. The Pages workflow runs the same command and fails if the committed pages drift from the locales.
+
+Each page sets `lang` (`en` or `pt-BR`) and `og:locale` (`en_US` or `pt_BR`). The navbar has a language switch with inline SVG flags, not emoji. The current language is marked with `aria-current="page"`. The other flag links to the equivalent page: the landing pages link to each other, and the 404 pages link to each other.
+
+GitHub Pages uses the root `404.html` for every unknown URL. That file sends an address under `/pt-br/` to `pt-br/404.html`.
+
+## Local preview
+
+From this directory:
+
+```bash
+python3 -m http.server 4173
+```
+
+Open `http://127.0.0.1:4173/`, `http://127.0.0.1:4173/pt-br/`, and both 404 pages.
+
+`404.html` sets a `<base>` URL because GitHub Pages serves that file while the browser stays on the missing address. On this repository's project site the base is `/whyproof/`. On a custom domain, or in the local server above, it is `/`.
+
+## Contact
+
+Every pilot and contact link reads `WHYPROOF_CONTACT_EMAIL` in `assets/js/config.js`. The address is `joaoariedi@gmail.com`. The subject line comes from `mail_subject` in the locale file: `WhyProof pilot` in English and `Piloto WhyProof` in Portuguese. There is no contact form, phone number, or WhatsApp link.
+
+## GitHub Pages
+
+Pages is not turned on yet. After this workflow is on `main`:
+
+1. Open the repository on GitHub, then Settings, then Pages.
+2. Under Build and deployment, set Source to GitHub Actions.
+3. The workflow `.github/workflows/pages.yml` publishes the site on every push to `main`. It uses `actions/upload-pages-artifact` and `actions/deploy-pages`.
+4. The project URL will be `https://joaoariedi.github.io/whyproof/`. Portuguese is at `https://joaoariedi.github.io/whyproof/pt-br/`.
+
+Do not add a CNAME until a domain exists. The workflow does not change repository settings.
+
+## Before launch
+
+- Run trademark searches on the name WhyProof (it is a working name).
+- Buy a domain only when you are ready, then decide whether to add a CNAME.
+- Enable GitHub Pages as described above.
+- Social cards use a relative image path (`assets/og.png`). After the public URL is known, prefix `og:image` and `twitter:image` with that origin so crawlers that ignore relative images still pick it up.
