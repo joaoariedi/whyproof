@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="{{html_lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{base_script}}{{hreflang}}
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#0B0D2A">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{asset}}assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="{{og_alt}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta property="og:locale:alternate" content="{{og_locale_alt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="{{asset}}assets/og.png">
+<meta name="twitter:image:alt" content="{{og_alt}}">
+<link rel="icon" href="{{asset}}favicon.ico" sizes="any">
+<link rel="icon" href="{{asset}}favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{asset}}favicon/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="{{asset}}favicon/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="{{asset}}favicon/apple-touch-icon.png">
+<link rel="manifest" href="{{asset}}site.webmanifest">
+<link rel="stylesheet" href="{{asset}}assets/css/fonts.css">
+<link rel="stylesheet" href="{{asset}}assets/css/base.css">
+<link rel="stylesheet" href="{{asset}}assets/css/site.css">
+</head>
+<body data-mail-subject="{{mail_subject}}">
+<!-- Contact links use WHYPROOF_CONTACT_EMAIL in assets/js/config.js. -->
+<a class="skip" href="#top">{{skip}}</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="{{aria_home}}"><img src="{{asset}}logo/whyproof-horizontal-on-dark.svg" alt="" width="279" height="64"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-label-closed="{{menu_closed}}" data-label-open="{{menu_open}}">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      <span class="sr-only">{{menu_closed}}</span>
+    </button>
+    <nav class="site-links" aria-label="{{aria_primary}}">
+      <ul id="site-nav">
+        <li><a href="#problem">{{nav_problem}}</a></li>
+        <li><a href="#how">{{nav_how}}</a></li>
+        <li><a href="#graph">{{nav_graph}}</a></li>
+        <li><a href="#who">{{nav_who}}</a></li>
+        <li><a href="#trust">{{nav_trust}}</a></li>
+        <li><a href="#pilot">{{nav_pilot}}</a></li>
+        <li><a href="#faq">{{nav_faq}}</a></li>
+      </ul>
+    </nav>
+    <div class="nav-end">
+    <nav class="lang" aria-label="{{aria_language}}">
+      <a href="{{href_pt}}" hreflang="pt-BR" lang="pt-BR"{{current_pt}} aria-label="Português (Brasil)">{{flag_br}}<span class="sr-only">Português (Brasil)</span></a>
+      <a href="{{href_en}}" hreflang="en" lang="en"{{current_en}} aria-label="English">{{flag_us}}<span class="sr-only">English</span></a>
+    </nav>
+    <a class="btn primary" data-contact="pilot" href="#pilot">{{cta_nav}}</a>
+  </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">{{eyebrow_hero}}</div>
+    <h1><span>{{tagline}}</span></h1>
+    <p class="lead">{{lead_hero}}</p>
+    <div class="cta">
+      <a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span aria-hidden="true">→</span></a>
+      <a class="btn ghost" href="#how">{{cta_how}}</a>
+    </div>
+    <div class="note"><span>{{note1}}</span><span>{{note2}}</span><span>{{note3}}</span></div>
+  </div>
+  <div class="chain-stack" role="group" aria-label="{{aria_chain}}">
+    <div class="mini"><b>{{parent_decision}}</b><span>DP-0139 · Q4 2026</span></div>
+    <div class="dcard">
+      <div class="top"><span>{{sample_when}}</span><span class="badge"><i></i>{{badge_anchored}}</span></div>
+      <p class="card-title">{{sample_title}}</p>
+      <div class="chips"><span class="chip"><span class="gl-dep"></span>{{chip_sales}}</span><span class="chip"><span class="gl-dep"></span>{{chip_finance}}</span><span class="chip"><span class="gl-per"></span>{{chip_head}}</span><span class="chip"><span class="gl-pro"></span>{{chip_channel}}</span></div>
+      <div class="scorebox">{{lbl_process}}<div class="bar"><u style="width:86%"></u></div>{{tag_strong}}</div>
+      <div class="hashline"><span>sha256</span>9f3a1c4e…b2d8e71b</div>
+    </div>
+    <div class="mini res"><b>{{result_added}}</b><span>{{result_when}}</span></div>
+  </div>
+</div></section>
+
+<section id="problem" class="band"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_problem}}</div>
+  <h2>{{h2_problem}}</h2>
+  <p class="lead">{{lead_problem}}</p>
+  <div class="grid3">
+    <div class="card"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-linecap="round"><path d="M4 6h14M4 11h9M4 16h12"/></svg></div><h3>{{p1_h}}</h3><p>{{p1_p}}</p></div>
+    <div class="card"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l5-5 4 4 7-8"/></svg></div><h3>{{p2_h}}</h3><p>{{p2_p}}</p></div>
+    <div class="card"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M11 7v4.5M11 15h.01"/></svg></div><h3>{{p3_h}}</h3><p>{{p3_p}}</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_how}}</div>
+  <h2>{{h2_how}}</h2>
+  <p class="lead">{{lead_how}}</p>
+  <div class="steps">
+    <div class="step"><h3>{{s1_h}}</h3><p>{{s1_p}}</p></div>
+    <div class="step"><h3>{{s2_h}}</h3><p>{{s2_p}}</p></div>
+    <div class="step"><h3>{{s3_h}}</h3><p>{{s3_p}}</p><div class="mini-code"><i>sha256</i> 9f3a1c4e7d20…b2d8e71b<br><em>■</em> {{anchored_line}}</div></div>
+    <div class="step"><h3>{{s4_h}}</h3><p>{{s4_p}}</p></div>
+  </div>
+</div></section>
+
+<section id="graph" class="band"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_graph}}</div>
+  <h2>{{h2_graph}}</h2>
+  <p class="lead">{{lead_graph}}</p>
+  <div class="graphbox">
+    <div class="legend">
+      <span><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="6" y="6" width="18" height="18" rx="5" fill="#FF4D8D"/></svg>{{leg_decision}}</span>
+      <span><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10" fill="#4361FF"/></svg>{{leg_dept}}</span>
+      <span><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="7" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="3"/></svg>{{leg_person}}</span>
+      <span><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="9" y="9" width="12" height="12" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="2.6" transform="rotate(45 15 15)"/></svg>{{leg_process}}</span>
+      <span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15H28" stroke="#8C95C7" stroke-width="2" stroke-dasharray="3 4"/></svg>{{leg_tag}}</span>
+      <span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15H28" stroke="#FF4D8D" stroke-width="3" stroke-linecap="round"/></svg>{{leg_chain}}</span>
+    </div>
+    <div class="scroll">
+    <svg class="graph" viewBox="0 0 1040 600" role="figure" aria-label="{{g_aria}}">
+    <defs>
+    <filter id="igglow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge>
+    <feMergeNode in="b"/>
+    <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+    </filter>
+    </defs>
+    <rect x="8" y="52" width="1024" height="138" rx="14" fill="rgba(255,255,255,.025)" stroke="rgba(140,149,199,.14)"/>
+    <text x="24" y="74" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" letter-spacing="1.4">{{g_decisions}}</text>
+    <rect x="8" y="240" width="1024" height="180" rx="14" fill="rgba(255,255,255,.025)" stroke="rgba(140,149,199,.14)"/>
+    <text x="24" y="262" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" letter-spacing="1.4">{{g_people}}</text>
+    <rect x="8" y="470" width="1024" height="115" rx="14" fill="rgba(255,255,255,.025)" stroke="rgba(140,149,199,.14)"/>
+    <text x="24" y="492" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" letter-spacing="1.4">{{g_depts}}</text>
+    <text x="140" y="38" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" text-anchor="middle">Q1 2027</text>
+    <path d="M140 44 V50" stroke="#8C95C7" opacity=".5"/>
+    <text x="335" y="38" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" text-anchor="middle">Q2 2027</text>
+    <path d="M335 44 V50" stroke="#8C95C7" opacity=".5"/>
+    <text x="530" y="38" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" text-anchor="middle">Q3 2027</text>
+    <path d="M530 44 V50" stroke="#8C95C7" opacity=".5"/>
+    <text x="725" y="38" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" text-anchor="middle">Q4 2027</text>
+    <path d="M725 44 V50" stroke="#8C95C7" opacity=".5"/>
+    <text x="920" y="38" fill="#8C95C7" font-family="Geist Mono,monospace" font-size="11" text-anchor="middle">Q1 2028</text>
+    <path d="M920 44 V50" stroke="#8C95C7" opacity=".5"/>
+    <path d="M60 44 H1000" stroke="#8C95C7" opacity=".35"/>
+    <path d="M150 500 V486 H880 V500" fill="none" stroke="#8C95C7" opacity=".45" stroke-width="1.6"/>
+    <path d="M640 500 V486 M400 500 V486 M520 486 V470" fill="none" stroke="#8C95C7" opacity=".45" stroke-width="1.6"/>
+    <path class="tl d1" d="M140 142 C140 318 150 344 150 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d1" d="M140 142 C140 318 400 344 400 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d1" d="M140 142 C140 218 95 224 95 300" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d1" d="M140 142 C140 251 215 263 215 372" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d2" d="M330 120 C330 305 400 335 400 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d2" d="M330 120 C330 206 330 214 330 300" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d3" d="M540 152 C540 323 400 349 400 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d3" d="M540 152 C540 323 640 349 640 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d3" d="M540 152 C540 224 590 228 590 300" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d3" d="M540 152 C540 256 440 268 440 372" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d4" d="M740 124 C740 308 640 336 640 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d4" d="M740 124 C740 308 880 336 880 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d4" d="M740 124 C740 209 590 215 590 300" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d4" d="M740 124 C740 241 760 255 760 372" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d5" d="M920 158 C920 326 880 352 880 520" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d5" d="M920 158 C920 227 880 231 880 300" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="tl d5" d="M920 158 C920 260 760 270 760 372" stroke="#8C95C7" stroke-width="1.3" stroke-dasharray="3 4" fill="none" opacity=".32"/>
+    <path class="ch d1 d2" d="M140 130 Q235.0 74 330 108" stroke="#FF4D8D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>
+    <path class="ch d2 d3" d="M330 108 Q435.0 74 540 140" stroke="#FF4D8D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>
+    <path class="ch d1 d3" d="M140 130 Q340.0 96 540 140" stroke="#FF4D8D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>
+    <path class="ch d3 d4" d="M540 140 Q640.0 78 740 112" stroke="#FF4D8D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>
+    <path class="ch d4 d5" d="M740 112 Q830.0 78 920 146" stroke="#FF4D8D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>
+    <path class="ch d3 d5" d="M540 140 Q730.0 106 920 146" stroke="#FF4D8D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>
+    <g class="nd">
+    <circle cx="150" cy="520" r="20" fill="#4361FF"/>
+    <text x="150" y="560" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="14" font-weight="600" text-anchor="middle">{{chip_sales}}</text>
+    </g>
+    <g class="nd">
+    <circle cx="400" cy="520" r="20" fill="#4361FF"/>
+    <text x="400" y="560" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="14" font-weight="600" text-anchor="middle">{{g_product}}</text>
+    </g>
+    <g class="nd">
+    <circle cx="640" cy="520" r="20" fill="#4361FF"/>
+    <text x="640" y="560" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="14" font-weight="600" text-anchor="middle">{{chip_finance}}</text>
+    </g>
+    <g class="nd">
+    <circle cx="880" cy="520" r="20" fill="#4361FF"/>
+    <text x="880" y="560" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="14" font-weight="600" text-anchor="middle">{{g_ops}}</text>
+    </g>
+    <g class="nd">
+    <circle cx="95" cy="300" r="9" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="3"/>
+    <text x="95" y="280" fill="#2FD6F0" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">{{chip_head}}</text>
+    </g>
+    <g class="nd">
+    <circle cx="330" cy="300" r="9" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="3"/>
+    <text x="330" y="280" fill="#2FD6F0" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">{{g_data}}</text>
+    </g>
+    <g class="nd">
+    <circle cx="590" cy="300" r="9" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="3"/>
+    <text x="590" y="280" fill="#2FD6F0" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">CFO</text>
+    </g>
+    <g class="nd">
+    <circle cx="880" cy="300" r="9" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="3"/>
+    <text x="880" y="280" fill="#2FD6F0" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">COO</text>
+    </g>
+    <g class="nd">
+    <rect x="207.8" y="364.8" width="14.4" height="14.4" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="2.6" transform="rotate(45 215 372)"/>
+    <text x="215" y="400" fill="#B9A6FF" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">{{g_pricing}}</text>
+    </g>
+    <g class="nd">
+    <rect x="432.8" y="364.8" width="14.4" height="14.4" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="2.6" transform="rotate(45 440 372)"/>
+    <text x="440" y="400" fill="#B9A6FF" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">{{chip_channel}}</text>
+    </g>
+    <g class="nd">
+    <rect x="752.8" y="364.8" width="14.4" height="14.4" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="2.6" transform="rotate(45 760 372)"/>
+    <text x="760" y="400" fill="#B9A6FF" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">{{g_credit}}</text>
+    </g>
+    <g class="dn d1" tabindex="0" role="img" aria-label="{{g_d1_aria}}">
+    <g filter="url(#igglow)">
+    <rect x="129" y="119" width="22" height="22" rx="3.3" fill="#FF4D8D" />
+    </g>
+    <text x="140" y="106" fill="#FF4D8D" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">DP-0138</text>
+    <text x="140" y="162" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">{{g_d1_name}}</text>
+    </g>
+    <g class="dn d2" tabindex="0" role="img" aria-label="{{g_d2_aria}}">
+    <g filter="url(#igglow)">
+    <rect x="319" y="97" width="22" height="22" rx="3.3" fill="#FF4D8D" />
+    </g>
+    <text x="330" y="84" fill="#FF4D8D" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">DP-0141</text>
+    <text x="330" y="140" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">{{g_d2_name}}</text>
+    </g>
+    <g class="dn d3" tabindex="0" role="img" aria-label="{{g_d3_aria}}">
+    <g filter="url(#igglow)">
+    <rect x="529" y="129" width="22" height="22" rx="3.3" fill="#FF4D8D" />
+    </g>
+    <text x="540" y="116" fill="#FF4D8D" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">DP-0142</text>
+    <text x="540" y="172" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">{{g_d3_name}}</text>
+    </g>
+    <g class="dn d4" tabindex="0" role="img" aria-label="{{g_d4_aria}}">
+    <g filter="url(#igglow)">
+    <rect x="729" y="101" width="22" height="22" rx="3.3" fill="#FF4D8D" />
+    </g>
+    <text x="740" y="88" fill="#FF4D8D" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">DP-0147</text>
+    <text x="740" y="144" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">{{g_d4_name}}</text>
+    </g>
+    <g class="dn d5" tabindex="0" role="img" aria-label="{{g_d5_aria}}">
+    <g filter="url(#igglow)">
+    <rect x="909" y="135" width="22" height="22" rx="3.3" fill="#FF4D8D" />
+    </g>
+    <text x="920" y="122" fill="#FF4D8D" font-family="Geist Mono,monospace" font-size="11.5" text-anchor="middle">DP-0151</text>
+    <text x="920" y="178" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">{{g_d5_name}}</text>
+    </g>
+    </svg>
+    </div>
+    <div class="hint">{{hint_sample}} <span class="dsk">{{hint_desktop}}</span><span class="mob">{{hint_mobile}}</span></div>
+  </div>
+  <div class="views">
+    <div><b>{{v1_h}}</b><span>{{v1_p}}</span></div>
+    <div><b>{{v2_h}}</b><span>{{v2_p}}</span></div>
+    <div><b>{{v3_h}}</b><span>{{v3_p}}</span></div>
+    <div><b>{{v4_h}}</b><span>{{v4_p}}</span></div>
+  </div>
+</div></section>
+
+<section id="who"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_who}}</div>
+  <h2>{{h2_who}}</h2>
+  <p class="lead">{{lead_who}}</p>
+  <div class="who">
+    <div class="card"><h3>{{w1_h}}</h3><p>{{w1_p}}</p></div>
+    <div class="card"><h3>{{w2_h}}</h3><p>{{w2_p}}</p></div>
+    <div class="card"><h3>{{w3_h}}</h3><p>{{w3_p}}</p></div>
+    <div class="card"><h3>{{w4_h}}</h3><p>{{w4_p}}</p></div>
+    <div class="card"><h3>{{w5_h}}</h3><p>{{w5_p}}</p></div>
+  </div>
+</div></section>
+
+<section id="score" class="band"><div class="wrap split">
+  <div>
+    <div class="eyebrow">{{eyebrow_score}}</div>
+    <h2>{{h2_score}}</h2>
+    <p class="lead">{{lead_score}}</p>
+    <ul class="checks">
+      <li>{{c1}}</li>
+      <li>{{c2}}</li>
+      <li>{{c3}}</li>
+      <li>{{c4}}</li>
+    </ul>
+    <p class="fine" style="margin-top:22px">{{fine_ai}}</p>
+  </div>
+  <div class="scorecard" role="group" aria-label="{{aria_score}}">
+    <div class="hd"><span>{{score_hd}}</span><span>{{score_illus}}</span></div>
+    <div class="dec"><div class="t"><span class="gl-dec"></span>{{ex1_t}}</div>
+      <div class="row">{{lbl_process}}<div class="bar"><u style="width:88%"></u></div><span class="tag">{{tag_strong}}</span></div>
+      <div class="row out">{{lbl_outcome}}<div class="bar"><u style="width:30%"></u></div><span class="tag">{{tag_below}}</span></div></div>
+    <div class="dec"><div class="t"><span class="gl-dec"></span>{{ex2_t}}</div>
+      <div class="row weak">{{lbl_process}}<div class="bar"><u style="width:22%"></u></div><span class="tag">{{tag_weak}}</span></div>
+      <div class="row out">{{lbl_outcome}}<div class="bar"><u style="width:90%"></u></div><span class="tag">{{tag_above}}</span></div></div>
+    <div class="fine">{{fine_repeat}}</div>
+  </div>
+</div></section>
+
+<section id="people"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_people}}</div>
+  <h2>{{h2_people}}</h2>
+  <p class="lead">{{lead_people}}</p>
+  <div class="acc">
+    <div class="card a1"><div class="pair"><span>{{pair1a}}</span><span>{{pair1b}}</span></div><h3>{{a1_h}}</h3><p>{{a1_p}}</p><div class="res">{{a1_res}}</div></div>
+    <div class="card a2"><div class="pair"><span>{{pair1a}}</span><span>{{pair2b}}</span></div><h3>{{a2_h}}</h3><p>{{a2_p}}</p><div class="res">{{a2_res}}</div></div>
+    <div class="card a3"><div class="pair"><span>{{pair3}}</span></div><h3>{{a3_h}}</h3><p>{{a3_p}}</p><div class="res">{{a3_res}}</div></div>
+  </div>
+  <p class="stance">{{stance}}</p>
+</div></section>
+
+<section id="trust" class="band"><div class="wrap split">
+  <div>
+    <div class="eyebrow">{{eyebrow_trust}}</div>
+    <h2>{{h2_trust}}</h2>
+    <p class="lead">{{lead_trust}}</p>
+    <div class="tiers">
+      <div class="tier"><b>{{t1_b}}</b><span>{{t1_span}}<small>{{t1_small}}</small></span></div>
+      <div class="tier"><b>{{t2_b}}</b><span>{{t2_span}}<small>{{t2_small}}</small></span></div>
+      <div class="tier"><b>{{t3_b}}</b><span>{{t3_span}}<small>{{t3_small}}</small></span></div>
+      <div class="tier"><b>{{t4_b}}</b><span>{{t4_span}}<small>{{t4_small}}</small></span></div>
+    </div>
+  </div>
+  <div class="onchain" role="group" aria-label="{{aria_onchain}}">
+    <div><div class="lbl">{{off_lbl}}</div><div class="box off">{{off_box}}</div></div>
+    <div><div class="lbl">{{on_lbl}}</div><div class="box on"><b>■</b> sha256: 9f3a1c4e7d20…b2d8e71b<br><b>■</b> {{on_meta}}</div></div>
+    <div class="fine">{{on_fine}}</div>
+  </div>
+</div></section>
+
+<section id="pilot"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_pilot}}</div>
+  <h2>{{h2_pilot}}</h2>
+  <p class="lead">{{lead_pilot}}</p>
+  <div class="pilot">
+    <div><b>01</b><h3>{{p01_h}}</h3><p>{{p01_p}}</p></div>
+    <div><b>02</b><h3>{{p02_h}}</h3><p>{{p02_p}}</p></div>
+    <div><b>03</b><h3>{{p03_h}}</h3><p>{{p03_p}}</p></div>
+    <div><b>04</b><h3>{{p04_h}}</h3><p>{{p04_p}}</p></div>
+  </div>
+  <div class="pilotcta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_talk}} <span aria-hidden="true">→</span></a><span>{{pilot_note}}</span></div>
+</div></section>
+
+<section id="faq" class="band"><div class="wrap faqgrid">
+  <div><div class="eyebrow">{{eyebrow_faq}}</div>
+  <h2>{{h2_faq}}</h2><p class="lead">{{lead_faq}}</p></div>
+  <div class="faq">
+    <details><summary>{{q1}}</summary><p>{{a1}}</p></details>
+    <details><summary>{{q2}}</summary><p>{{a2}}</p></details>
+    <details><summary>{{q3}}</summary><p>{{a3}}</p></details>
+    <details><summary>{{q4}}</summary><p>{{a4}}</p></details>
+    <details><summary>{{q5}}</summary><p>{{a5}}</p></details>
+    <details><summary>{{q6}}</summary><p>{{a6}}</p></details>
+    <details><summary>{{q7}}</summary><p>{{a7}}</p></details>
+    <details><summary>{{q8}}</summary><p>{{a8}}</p></details>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_final}}</div>
+  <h2>{{h2_final}}</h2>
+  <p class="lead">{{lead_final}}</p>
+  <div class="cta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span aria-hidden="true">→</span></a></div>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo"><img src="{{asset}}logo/whyproof-horizontal-on-dark.svg" alt="WhyProof" width="279" height="64"></div>
+      <p>{{tagline}}</p>
+    </div>
+    <nav aria-label="{{aria_footer}}">
+      <a href="#problem">{{nav_problem}}</a>
+      <a href="#how">{{nav_how}}</a>
+      <a href="#graph">{{nav_graph}}</a>
+      <a href="#trust">{{nav_trust}}</a>
+      <a href="#pilot">{{nav_pilot}}</a>
+      <a href="#faq">{{nav_faq}}</a>
+      <a data-contact="plain" href="#pilot">{{contact}}</a>
+    </nav>
+    <small>{{legal}}</small>
+  </div>
+</footer>
+<script src="{{asset}}assets/js/config.js" defer></script>
+<script src="{{asset}}assets/js/site.js" defer></script>
+</body>
+</html>

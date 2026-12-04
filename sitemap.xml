@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Paths are site-relative so this file works on GitHub Pages and on a
+       future domain. hreflang values here use the same relative paths. -->
+  <url>
+    <loc>./</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="./"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="./"/>
+  </url>
+  <url>
+    <loc>pt-br/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="./"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="./"/>
+  </url>
+</urlset>
