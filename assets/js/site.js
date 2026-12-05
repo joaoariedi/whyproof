@@ -43,19 +43,31 @@
   var scene = document.querySelector(".hero-anim");
   if (!scene) return;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var onScreen = true;
+  var hero = scene.closest(".hero") || scene;
+  function heroInView() {
+    var rect = hero.getBoundingClientRect();
+    var view = window.innerHeight || document.documentElement.clientHeight || 0;
+    return rect.bottom > 0 && rect.top < view;
+  }
   function syncScene() {
-    var play = !reduce.matches && !document.hidden && onScreen;
-    scene.classList.toggle("is-playing", play);
+    var play = !reduce.matches && document.visibilityState !== "hidden" && heroInView();
+    if (play) hero.classList.add("is-playing");
+    else hero.classList.remove("is-playing");
   }
-  if ("IntersectionObserver" in window) {
-    var watch = new IntersectionObserver(function (entries) {
-      onScreen = entries[0].isIntersecting;
-      syncScene();
-    }, { threshold: 0.2 });
-    watch.observe(scene);
-  }
+  syncScene();
+  window.addEventListener("load", syncScene);
+  window.addEventListener("pageshow", syncScene);
   document.addEventListener("visibilitychange", syncScene);
   if (reduce.addEventListener) reduce.addEventListener("change", syncScene);
-  syncScene();
+  if ("IntersectionObserver" in window) {
+    var watch = new IntersectionObserver(function (entries) {
+      var visible = false;
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) visible = true;
+      }
+      if (!visible && !heroInView()) hero.classList.remove("is-playing");
+      else syncScene();
+    }, { threshold: 0 });
+    watch.observe(hero);
+  }
 })();

@@ -94,7 +94,7 @@ section h2 { font-size: clamp(30px, 4.4vw, 48px); margin: 14px 0 18px; max-width
   min-height: calc(100svh - 68px);
   display: flex;
   align-items: center;
-  padding: 28px 0 56px;
+  padding: 32px 0 56px;
   overflow: hidden;
 }
 .hero::before {
@@ -441,64 +441,57 @@ footer small {
 .enforce li { color: var(--lav); font-size: 15.5px; padding: 14px 0 14px 28px; border-top: 1px solid var(--line); position: relative; }
 .enforce li::before { content: ""; position: absolute; left: 0; top: 18px; width: 12px; height: 12px; border-radius: 3px; background: var(--mag); }
 
-.hero-anim.is-playing .link { animation: link-draw 14s ease-in-out infinite; }
-.hero-anim.is-playing .l-result { animation-delay: 8.4s; animation-fill-mode: backwards; }
-.hero-anim.is-playing .node { animation: node-in 14s ease-in-out infinite; }
-.hero-anim.is-playing .result { animation-delay: 8.6s; animation-fill-mode: backwards; }
-.hero-anim .sealed, .hero-anim .chain-hash { opacity: 0; }
-.hero-anim.is-playing .decision { animation: decision-seal 14s ease-in-out infinite; }
-.hero-anim.is-playing .sealed,
-.hero-anim.is-playing .chain-hash { animation: sealed-in 14s ease-in-out infinite; }
-.hero-anim.is-playing .hash { animation: hash-in 14s ease-in-out infinite; }
-.hero-anim.is-playing .block { animation: block-glow 14s ease-in-out infinite; }
-.hero-anim.is-playing .b2 { animation-delay: .25s; }
-.hero-anim.is-playing .b3 { animation-delay: .5s; }
-.hero-anim.is-playing .scroll-cue .chev, .hero .scroll-cue .chev { animation: cue-bob 1.8s ease-in-out infinite; }
+/* Static sealed illustration. This is what shows with no JavaScript and with reduced motion. */
+.hero-anim .l-in { stroke-dasharray: 100; stroke-dashoffset: 0; }
+.hero-anim .l-result { opacity: 1; }
+.hero-anim .sealed, .hero-anim .chain-hash, .hero-anim .result { opacity: 1; }
+.hero-anim .node-hash { opacity: 0; }
+.hero-anim .mark { fill-opacity: 0.22; }
+.hero-anim .block { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
 
-@keyframes link-draw {
-  0% { stroke-dasharray: 8 240; stroke-dashoffset: 240; opacity: 0; }
-  12% { opacity: 1; }
-  28%, 78% { stroke-dasharray: 240 0; stroke-dashoffset: 0; opacity: 1; }
-  92%, 100% { stroke-dasharray: 8 240; stroke-dashoffset: 240; opacity: 0; }
+.hero.is-playing .l-in { animation: draw-in 16s linear infinite; }
+.hero.is-playing .l-result,
+.hero.is-playing .result { animation: result-in 16s linear infinite; }
+.hero.is-playing .sealed,
+.hero.is-playing .chain-hash { animation: seal-in 16s linear infinite; }
+.hero.is-playing .node-hash { animation: hash-on-node 16s linear infinite; }
+.hero.is-playing .mark { animation: decision-fill 16s linear infinite; }
+.hero.is-playing .block { animation: block-glow 16s linear infinite; }
+.hero.is-playing .scroll-cue .chev { animation: cue-bob 1.8s ease-in-out infinite; }
+
+@keyframes draw-in {
+  0%, 12% { stroke-dashoffset: 0; }
+  24% { stroke-dashoffset: 100; }
+  40%, 100% { stroke-dashoffset: 0; }
 }
-@keyframes node-in {
-  0%, 4% { opacity: 0; }
-  16%, 82% { opacity: 1; }
-  96%, 100% { opacity: 0; }
+@keyframes result-in {
+  0%, 12% { opacity: 1; }
+  20%, 62% { opacity: 0; }
+  74%, 100% { opacity: 1; }
 }
-@keyframes hash-in {
-  0%, 30% { opacity: 0; }
-  40%, 78% { opacity: 1; }
-  92%, 100% { opacity: 0; }
+@keyframes seal-in {
+  0%, 12% { opacity: 1; }
+  20%, 50% { opacity: 0; }
+  64%, 100% { opacity: 1; }
 }
-@keyframes decision-seal {
-  0%, 8% { opacity: 0; }
-  16%, 46% { opacity: 1; }
-  58%, 100% { opacity: 0; }
+@keyframes hash-on-node {
+  0%, 38% { opacity: 0; }
+  46%, 54% { opacity: 1; }
+  64%, 100% { opacity: 0; }
 }
-@keyframes sealed-in {
-  0%, 48% { opacity: 0; }
-  60%, 82% { opacity: 1; }
-  94%, 100% { opacity: 0; }
+@keyframes decision-fill {
+  0%, 12% { fill-opacity: 0.22; }
+  22%, 52% { fill-opacity: 1; }
+  64%, 100% { fill-opacity: 0.22; }
 }
 @keyframes block-glow {
-  0%, 46% { fill: rgba(67, 97, 255, .08); stroke: #8C95C7; }
-  58%, 82% { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
-  100% { fill: rgba(67, 97, 255, .08); stroke: #8C95C7; }
+  0%, 12% { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
+  22%, 56% { fill: rgba(67, 97, 255, .1); stroke: #8C95C7; }
+  68%, 100% { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
 }
 @keyframes cue-bob {
   0%, 100% { transform: translateY(0) rotate(45deg); }
   50% { transform: translateY(6px) rotate(45deg); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-anim .link { stroke-dasharray: none; opacity: 1; }
-  .hero-anim .node, .hero-anim .hash, .hero-anim .block { opacity: 1; }
-  .hero-anim .decision { opacity: 1; }
-  .hero-anim .sealed, .hero-anim .chain-hash { opacity: 1; }
-  .hero-anim .l-result { stroke-dasharray: 4 5; }
-  .hero-anim .block { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
-  .scroll-cue .chev { transform: rotate(45deg); }
 }
 
 @media (max-width: 1200px) {
@@ -543,9 +536,10 @@ footer small {
   .wrap { width: min(1180px, 100% - 32px); }
   section { padding: 76px 0; }
   .hero {
+    align-items: flex-start;
     min-height: calc(100svh - 68px);
     max-height: calc(100svh - 68px);
-    padding: 12px 0 40px;
+    padding: 28px 0 12px;
   }
   .hero .wrap { width: min(1180px, 100% - 32px); gap: 8px; }
   .hero h1 { font-size: clamp(28px, 7.4vw, 36px); }
