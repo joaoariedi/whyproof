@@ -437,8 +437,6 @@ section h2 { font-size: clamp(30px, 4.4vw, 48px); margin: 14px 0 18px; max-width
 .pilot b { display: block; font: 500 13px var(--mono); color: var(--cyan); letter-spacing: .1em; margin-bottom: 10px; }
 .pilot h3 { font-size: 18px; margin-bottom: 8px; }
 .pilot p { color: var(--dusk); font-size: 15px; }
-.pilotcta { margin-top: 40px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
-.pilotcta span { color: var(--dusk); font-size: 15.5px; }
 
 .faqgrid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
 .faq { display: grid; gap: 12px; }
@@ -455,8 +453,7 @@ details p { color: var(--dusk); padding: 0 0 22px; font-size: 16.5px; max-width:
 .final::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 300px at 50% 60%, rgba(67, 97, 255, .3), transparent 70%); }
 .final .wrap { position: relative; }
 .final h2 { margin-inline: auto; font-size: clamp(34px, 5.4vw, 64px); }
-.final .lead { margin: 0 auto 34px; }
-.final .cta { justify-content: center; }
+.final .lead { margin: 0 auto; }
 
 footer { border-top: 1px solid var(--line); padding: 44px 0 56px; color: var(--dusk); font-size: 14.5px; }
 footer .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; align-items: start; }
