@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="alternate" hreflang="en" href="./">
-<link rel="alternate" hreflang="pt-BR" href="pt-br/">
-<link rel="alternate" hreflang="x-default" href="./">
+<link rel="alternate" hreflang="en" href="https://joaoariedi.github.io/whyproof/">
+<link rel="alternate" hreflang="pt-BR" href="https://joaoariedi.github.io/whyproof/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://joaoariedi.github.io/whyproof/">
 
 <title>WhyProof: Proof of why. Verifiable decision records for your company</title>
 <meta name="description" content="WhyProof turns important decisions into documented, linked and verifiable records. Only hashes go on-chain. Boards, investors and auditors can see how your company decided, not just what it decided.">
+<link rel="canonical" href="https://joaoariedi.github.io/whyproof/">
 <meta name="theme-color" content="#0B0D2A">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="WhyProof: Proof of why. Verifiable decision records for your company">
 <meta property="og:description" content="WhyProof turns important decisions into documented, linked and verifiable records. Only hashes go on-chain. Boards, investors and auditors can see how your company decided, not just what it decided.">
-<meta property="og:image" content="assets/og.png">
+<meta property="og:url" content="https://joaoariedi.github.io/whyproof/">
+<meta property="og:image" content="https://joaoariedi.github.io/whyproof/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
@@ -25,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="WhyProof: Proof of why. Verifiable decision records for your company">
 <meta name="twitter:description" content="WhyProof turns important decisions into documented, linked and verifiable records. Only hashes go on-chain. Boards, investors and auditors can see how your company decided, not just what it decided.">
-<meta name="twitter:image" content="assets/og.png">
+<meta name="twitter:image" content="https://joaoariedi.github.io/whyproof/assets/og.png">
 <meta name="twitter:image:alt" content="WhyProof. Proof of why. Verifiable decision records for your company.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
@@ -51,6 +53,7 @@
       <ul id="site-nav">
         <li><a href="#problem">Problem</a></li>
         <li><a href="#how">How it works</a></li>
+        <li><a href="#method">Method</a></li>
         <li><a href="#graph">Org graph</a></li>
         <li><a href="#who">Who it's for</a></li>
         <li><a href="#trust">Trust</a></li>
@@ -70,14 +73,18 @@
 
 <main id="top">
 <section class="hero"><div class="wrap">
+  <h1><span>Verifiable records of why you decided.</span></h1>
+  <p class="lead">Boards, investors and auditors can check how you decided.</p>
+  <div class="cta">
+    <a class="btn primary" data-contact="pilot" href="#pilot">Request a pilot conversation <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn ghost" href="#how">See how it works</a>
+  </div>
+</div></section>
+
+<section class="record" aria-labelledby="record-title"><div class="wrap record-grid">
   <div>
-    <div class="eyebrow">Decision records, verified</div>
-    <h1><span>Proof of why.</span></h1>
-    <p class="lead">A company is a chain of decisions. <b>WhyProof</b> documents each important one, links it to the departments, people and processes it touched, and anchors its fingerprint on-chain, so boards, investors and auditors can verify <b>how you decided</b>, not just what you decided.</p>
-    <div class="cta">
-      <a class="btn primary" data-contact="pilot" href="#pilot">Request a pilot conversation <span aria-hidden="true">→</span></a>
-      <a class="btn ghost" href="#how">See how it works</a>
-    </div>
+    <h2 id="record-title" class="sr-only">An illustrative decision record</h2>
+    <p class="lead">WhyProof records each important decision in a Decision Paper, links it to the departments, people and processes it touched, and anchors its fingerprint on-chain. On the review date a Results Paper is linked to it, so boards, investors and auditors can verify <b>how you decided</b>, not just what you decided.</p>
     <div class="note"><span>Only hashes go on-chain</span><span>Papers stay private</span><span>Role-based views</span></div>
   </div>
   <div class="chain-stack" role="group" aria-label="Illustrative linked decision records">
@@ -109,10 +116,81 @@
   <h2>From decision to verifiable record in four steps.</h2>
   <p class="lead">WhyProof fits the way teams already decide. It adds structure, links and a fingerprint, without moving your documents onto a blockchain.</p>
   <div class="steps">
-    <div class="step"><h3>Write the decision paper</h3><p>A short template: the problem, the data and information used, options considered, pros and cons, resources, timing and who is involved. If the data is missing, the first decision is how to get it.</p></div>
-    <div class="step"><h3>Link and tag it</h3><p>Connect the paper to the decisions that led to it and tag the departments, people and processes it touches. AI can suggest tags; a person confirms them.</p></div>
-    <div class="step"><h3>Hash and anchor</h3><p>The paper is fingerprinted with SHA-256 and the hash is anchored on Solana. The paper itself never leaves your control.</p><div class="mini-code"><i>sha256</i> 9f3a1c4e7d20…b2d8e71b<br><em>■</em> anchored · timestamped</div></div>
-    <div class="step"><h3>Follow the results</h3><p>Results are added to the same record as new, linked versions. Anyone with permission can verify that what they read matches what was anchored.</p></div>
+    <div class="step"><h3>Write the Decision Paper</h3><p>A short template: the issue, the data and information used, options considered, pros and cons, resources, timing and who is involved. If the data is missing, the first decision is how to get it.</p></div>
+    <div class="step"><h3>Link and tag it</h3><p>Connect the Decision Paper to the decisions that led to it and tag the departments, people and processes it touches. AI can suggest tags; a person confirms them.</p></div>
+    <div class="step"><h3>Hash and anchor</h3><p>The Decision Paper is fingerprinted with SHA-256 and the hash is anchored on Solana. The paper itself never leaves your control.</p><div class="mini-code"><i>sha256</i> 9f3a1c4e7d20…b2d8e71b<br><em>■</em> anchored · timestamped</div></div>
+    <div class="step"><h3>Open the Results Paper</h3><p>On the review date, results are written in a linked Results Paper. Anyone with permission can verify that what they read matches what was anchored.</p></div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <div class="eyebrow">Methodology</div>
+  <h2>A Decision Paper, then a Results Paper.</h2>
+  <p class="lead">The Decision Paper is how a choice gets made. Its expected results carry a review date, and that date opens a linked Results Paper.</p>
+  <div class="papers">
+    <article class="paper paper-decision">
+      <header>
+        <p class="ex">Example</p>
+        <h3>Decision Paper</h3>
+        <p class="paper-id">DP-014 · Finance</p>
+        <ul class="paper-meta">
+          <li><span>Status</span> Open</li>
+          <li><span>Owner</span> —</li>
+          <li><span>Review date</span> —</li>
+        </ul>
+      </header>
+      <ol class="paper-secs">
+        <li><h4>Issue</h4><p>What needs deciding, why it matters now, and what waiting costs.</p></li>
+        <li><h4>Data and information</h4><p>What we know, each item with its source, date and confidence. And what is still missing.</p></li>
+        <li><h4>Readiness gate</h4><p>Can we decide with what we have? If not, list information actions. The paper stays Blocked until they turn data into information.</p></li>
+        <li><h4>Options</h4><p>At least two, one of them “do nothing”. Pros, cons, risks, cost, and how reversible each option is.</p></li>
+        <li><h4>People</h4><p>One accountable owner. Who contributed, who was consulted, and who was informed. Disagreement goes on the record.</p></li>
+        <li><h4>Decision</h4><p>The option chosen and why, including why not the others. The assumptions. Expected results, each with a metric, a target and a date. The review date and the stop criteria.</p></li>
+        <li><h4>Proof</h4><p>SHA-256 hash, Solana anchor, the previous paper in the chain, and the version.</p></li>
+      </ol>
+    </article>
+    <p class="paper-link"><span class="line" aria-hidden="true"></span>The review date opens the Results Paper.<span class="line" aria-hidden="true"></span></p>
+    <article class="paper paper-results">
+      <header>
+        <p class="ex">Example</p>
+        <h3>Results Paper</h3>
+        <p class="paper-id">Linked to DP-014</p>
+        <ul class="paper-meta">
+          <li><span>Review date</span> —</li>
+          <li><span>Author</span> —</li>
+        </ul>
+      </header>
+      <ol class="paper-secs">
+        <li><h4>Expected vs. actual</h4><p>Each metric from the decision: its target, the actual result, and the gap. No outcome is invented here.</p></li>
+        <li><h4>Assumptions</h4><p>Which assumptions held, and which broke.</p></li>
+        <li><h4>Outside factors</h4><p>What happened outside the team’s control, so luck stays apart from judgment.</p></li>
+        <li><h4>Process review</h4><p>Was the information enough? Were the options real? Was disagreement heard? This feeds the decision score. The outcome is graded separately.</p></li>
+        <li><h4>Learnings and next step</h4><p>Continue, adjust, or reverse. Any new issue links back to this Results Paper.</p></li>
+        <li><h4>Proof</h4><p>Hash, Solana anchor, and the link back to the Decision Paper.</p></li>
+      </ol>
+    </article>
+  </div>
+  <div class="method-split">
+    <div>
+      <h3>Readiness gate</h3>
+      <p class="lead">When information is missing, the issue cannot be decided yet. Actions close the gap, and only then does the gate open.</p>
+      <ol class="gate-loop">
+        <li class="g-miss"><strong>Information missing</strong><span>The issue is named, but what we know is not enough.</span></li>
+        <li class="g-block"><strong>Blocked</strong><span>The Decision Paper stays Blocked. It cannot be marked Decided.</span></li>
+        <li class="g-act"><strong>Information actions</strong><span>Each action has a question, an owner and a due date. Data comes in and becomes information.</span></li>
+        <li class="g-ready"><strong>Ready to decide</strong><span>The gate can pass. The decision is made from the record, not from a guess.</span></li>
+      </ol>
+    </div>
+    <div class="enforce">
+      <h3>The tool enforces the method</h3>
+      <ul>
+        <li>An issue cannot be marked Decided until the readiness gate passes and at least two options are recorded.</li>
+        <li>Missing data creates tracked information actions that block the decision.</li>
+        <li>Every decision needs measurable expected results and a review date.</li>
+        <li>On the review date, a Results Paper is created and linked, and the decision score stays open until it is filed.</li>
+        <li>A paper cannot be edited after it is anchored. Changes become a new version in the chain.</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
@@ -129,7 +207,7 @@
       <span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15H28" stroke="#8C95C7" stroke-width="2" stroke-dasharray="3 4"/></svg>Tag link</span>
       <span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15H28" stroke="#FF4D8D" stroke-width="3" stroke-linecap="round"/></svg>Decision chain</span>
     </div>
-    <div class="scroll">
+    <div class="scroll-wrap"><div class="scroll">
     <svg class="graph" viewBox="0 0 1040 600" role="figure" aria-label="Sample impact graph: five linked decisions across four quarters, tagged to departments, people and processes">
     <defs>
     <filter id="igglow" x="-80%" y="-80%" width="260%" height="260%">
@@ -262,7 +340,7 @@
     <text x="920" y="178" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">Open new market</text>
     </g>
     </svg>
-    </div>
+    </div></div>
     <div class="hint">Illustrative sample data. <span class="dsk">Hover or focus a decision to see what it touched.</span><span class="mob">Swipe sideways to see the full graph.</span></div>
   </div>
   <div class="views">
@@ -336,7 +414,7 @@
     </div>
   </div>
   <div class="onchain" role="group" aria-label="What stays private and what is anchored">
-    <div><div class="lbl">Stays in your systems</div><div class="box off">Decision paper · data and analysis<br>Options, pros and cons<br>Names, roles, results</div></div>
+    <div><div class="lbl">Stays in your systems</div><div class="box off">Decision Paper · data and analysis<br>Options, pros and cons<br>Names, roles, results</div></div>
     <div><div class="lbl">Anchored on Solana</div><div class="box on"><b>■</b> sha256: 9f3a1c4e7d20…b2d8e71b<br><b>■</b> timestamp · version link</div></div>
     <div class="fine">Nothing personal is written on-chain. Changing a paper creates a new linked version with a new hash; history is never overwritten.</div>
   </div>
@@ -348,24 +426,24 @@
   <p class="lead">A pilot is a small, practical way to see if decision records change how your team works, before you commit to anything bigger.</p>
   <div class="pilot">
     <div><b>01</b><h3>Scope</h3><p>Pick one department and the types of decision worth recording.</p></div>
-    <div><b>02</b><h3>Set up</h3><p>Tailor the decision-paper template and the tag structure to your organization.</p></div>
+    <div><b>02</b><h3>Set up</h3><p>Tailor the Decision Paper template and the tag structure to your organization.</p></div>
     <div><b>03</b><h3>Record</h3><p>Document real decisions and anchor them. Link results as they arrive.</p></div>
     <div><b>04</b><h3>Review</h3><p>Look at your org graph together and decide what to roll out next.</p></div>
   </div>
-  <div class="pilotcta"><a class="btn primary" data-contact="pilot" href="#pilot">Talk about a pilot <span aria-hidden="true">→</span></a><span>Tell us about your team. We'll reply with next steps.</span></div>
+  <div class="pilotcta"><a class="btn primary" data-contact="pilot" href="#pilot">Talk about a pilot <span class="arrow" aria-hidden="true">→</span></a><span>Tell us about your team. We'll reply with next steps.</span></div>
 </div></section>
 
 <section id="faq" class="band"><div class="wrap faqgrid">
   <div><div class="eyebrow">FAQ</div>
   <h2>Questions people ask first.</h2><p class="lead">Short answers on privacy, scoring and how anchoring works.</p></div>
   <div class="faq">
-    <details><summary>Are my documents stored on the blockchain?</summary><p>No. Only a SHA-256 hash of each paper, plus a timestamp, is anchored on Solana. The paper stays in your systems. The hash lets anyone with the paper confirm it hasn't been changed.</p></details>
+    <details><summary>Are my documents stored on the blockchain?</summary><p>No. Only a SHA-256 hash of each Decision Paper, plus a timestamp, is anchored on Solana. The paper stays in your systems. The hash lets anyone with the paper confirm it hasn't been changed.</p></details>
     <details><summary>What happens if a decision is updated?</summary><p>Updates and results are added as new versions linked to the original, each with its own hash. The earlier versions remain, so the timeline shows exactly how a decision and its results evolved.</p></details>
-    <details><summary>What stops a company from recording only its good decisions?</summary><p>Teams define decision types that must be recorded, such as material spend or board-level choices. Gap checks can flag a significant action that has no matching paper, so a missing record is visible too.</p></details>
+    <details><summary>What stops a company from recording only its good decisions?</summary><p>Teams define decision types that must be recorded, such as material spend or board-level choices. Gap checks can flag a significant action that has no matching Decision Paper, so a missing record is visible too.</p></details>
     <details><summary>Is the score a performance review of people?</summary><p>No. The score reads the quality of the decision process on each record, and it is kept separate from outcomes. Its main use is to show where support and training will help.</p></details>
-    <details><summary>Who can see names and results?</summary><p>Access follows roles. Managers see who decided what within the teams they run. Investors and boards see summaries and scores by default. Auditors can be granted full papers. The public sees only hashes.</p></details>
-    <details><summary>What does the AI do?</summary><p>It helps draft summaries and suggests tags. A named person reviews and signs off before anything reaches investors or the board, and the underlying paper is always the source of truth.</p></details>
-    <details><summary>Do we need to know about crypto to use it?</summary><p>No. Your team writes decision papers. Anchoring happens behind the scenes, and the verifier lets anyone check a record without a deep knowledge of blockchains.</p></details>
+    <details><summary>Who can see names and results?</summary><p>Access follows roles. Managers see who decided what within the teams they run. Investors and boards see summaries and scores by default. Auditors can be granted the Decision Paper and the Results Paper. The public sees only hashes.</p></details>
+    <details><summary>What does the AI do?</summary><p>It helps draft summaries and suggests tags. A named person reviews and signs off before anything reaches investors or the board, and the Decision Paper is always the source of truth.</p></details>
+    <details><summary>Do we need to know about crypto to use it?</summary><p>No. Your team writes Decision Papers. Anchoring happens behind the scenes, and the verifier lets anyone check a record without a deep knowledge of blockchains.</p></details>
     <details><summary>Does this replace legal or audit advice?</summary><p>No. WhyProof provides evidence of how decisions were made. It doesn't replace legal, compliance or audit judgment.</p></details>
   </div>
 </div></section>
@@ -374,7 +452,7 @@
   <div class="eyebrow">Ready when you are</div>
   <h2>Make your next big decision one you can prove.</h2>
   <p class="lead">Start a conversation about a pilot with your team.</p>
-  <div class="cta"><a class="btn primary" data-contact="pilot" href="#pilot">Request a pilot conversation <span aria-hidden="true">→</span></a></div>
+  <div class="cta"><a class="btn primary" data-contact="pilot" href="#pilot">Request a pilot conversation <span class="arrow" aria-hidden="true">→</span></a></div>
 </div></section>
 </main>
 <footer>
@@ -386,6 +464,7 @@
     <nav aria-label="Footer">
       <a href="#problem">Problem</a>
       <a href="#how">How it works</a>
+      <a href="#method">Method</a>
       <a href="#graph">Org graph</a>
       <a href="#trust">Trust</a>
       <a href="#pilot">Pilot</a>

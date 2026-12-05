@@ -12,6 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = ROOT / "src" / "locales"
 TEMPLATES = ROOT / "src" / "templates"
+SITE = json.loads((ROOT / "src" / "site.json").read_text())
+ORIGIN = SITE["origin"].rstrip("/")
 
 FLAG_BR = (
     '<svg class="flag" viewBox="0 0 20 14" aria-hidden="true" focusable="false">'
@@ -59,28 +61,29 @@ BASE_SCRIPT = """<script>
 </script>
 """
 
-SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
+def sitemap(origin):
+    en = origin + "/"
+    pt = origin + "/pt-br/"
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <!-- Paths are site-relative so this file works on GitHub Pages and on a
-       future domain. hreflang values here use the same relative paths. -->
   <url>
-    <loc>./</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>{en}</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="./"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="./"/>
+    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>
   </url>
   <url>
-    <loc>pt-br/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>{pt}</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="./"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="./"/>
+    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>
   </url>
 </urlset>
 """
@@ -138,12 +141,19 @@ def main():
     home_tpl = (TEMPLATES / "home.html").read_text()
     missing_tpl = (TEMPLATES / "404.html").read_text()
 
+    home_en = ORIGIN + "/"
+    home_pt = ORIGIN + "/pt-br/"
+    page_404_en = ORIGIN + "/404.html"
+    page_404_pt = ORIGIN + "/pt-br/404.html"
+    og_image = ORIGIN + "/assets/og.png"
     en_home = page_values(
         en,
         html_lang="en",
         og_locale="en_US",
         og_locale_alt="pt_BR",
-        hreflang=hreflang("./", "pt-br/", "./"),
+        canonical=home_en,
+        og_image=og_image,
+        hreflang=hreflang(home_en, home_pt, home_en),
         current_en=' aria-current="page"',
         href_en="./",
         href_pt="pt-br/",
@@ -154,7 +164,9 @@ def main():
         og_locale="pt_BR",
         og_locale_alt="en_US",
         asset="../",
-        hreflang=hreflang("../", "./", "../"),
+        canonical=home_pt,
+        og_image=og_image,
+        hreflang=hreflang(home_en, home_pt, home_en),
         current_pt=' aria-current="page"',
         href_en="../",
         href_pt="./",
@@ -165,7 +177,9 @@ def main():
         og_locale="en_US",
         og_locale_alt="pt_BR",
         base_script=BASE_SCRIPT,
-        hreflang=hreflang("404.html", "pt-br/404.html", "404.html"),
+        canonical=page_404_en,
+        og_image=og_image,
+        hreflang=hreflang(page_404_en, page_404_pt, page_404_en),
         current_en=' aria-current="page"',
         href_en="404.html",
         href_pt="pt-br/404.html",
@@ -177,11 +191,13 @@ def main():
         og_locale="pt_BR",
         og_locale_alt="en_US",
         asset="../",
-        hreflang=hreflang("../404.html", "404.html", "../404.html"),
+        canonical=page_404_pt,
+        og_image=og_image,
+        hreflang=hreflang(page_404_en, page_404_pt, page_404_en),
         current_pt=' aria-current="page"',
         href_en="../404.html",
-        href_pt="404.html",
-        home="../",
+        href_pt="./",
+        home="./",
     )
 
     (ROOT / "index.html").write_text(render(home_tpl, en_home))
@@ -190,8 +206,11 @@ def main():
     pt_dir.mkdir(exist_ok=True)
     (pt_dir / "index.html").write_text(render(home_tpl, pt_home))
     (pt_dir / "404.html").write_text(render(missing_tpl, pt_404))
-    (ROOT / "sitemap.xml").write_text(SITEMAP)
-    print("wrote index.html, 404.html, pt-br/index.html, pt-br/404.html, sitemap.xml")
+    (ROOT / "sitemap.xml").write_text(sitemap(ORIGIN))
+    (ROOT / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\nSitemap: " + ORIGIN + "/sitemap.xml\n"
+    )
+    print("wrote index.html, 404.html, pt-br/index.html, pt-br/404.html, sitemap.xml, robots.txt")
 
 
 if __name__ == "__main__":
