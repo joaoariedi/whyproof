@@ -90,7 +90,7 @@
         <p class="hcard-title">{{hc_title}}</p>
         <div class="hcard-bars">
           <span class="hcard-lbl">{{lbl_result}}</span><span class="bar res" aria-hidden="true"><u style="width:80%"></u></span><span>{{hc_on_target}}</span>
-          <span class="hcard-lbl">{{lbl_process}}</span><span class="bar proc" aria-hidden="true"><u style="width:18%"></u></span><span class="hcard-val">{{hc_weak}}</span>
+          <span class="hcard-lbl">{{lbl_process}}</span><span class="bar proc" aria-hidden="true"><u style="width:18%"></u></span><span class="hcard-val">{{tag_weak}}</span>
         </div>
         <ul class="hcard-list">
           <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p1}}</li>
@@ -105,7 +105,7 @@
         <p class="hcard-title">{{hc_title}}</p>
         <div class="hcard-bars">
           <span class="hcard-lbl">{{lbl_result}}</span><span class="bar res" aria-hidden="true"><u style="width:80%"></u></span><span>{{hc_on_target}}</span>
-          <span class="hcard-lbl">{{lbl_process}}</span><span class="bar proc" aria-hidden="true"><u style="width:88%"></u></span><span class="hcard-val">{{hc_strong}}</span>
+          <span class="hcard-lbl">{{lbl_process}}</span><span class="bar proc" aria-hidden="true"><u style="width:88%"></u></span><span class="hcard-val">{{tag_strong}}</span>
         </div>
         <ul class="hcard-list">
           <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g1}}</li>
@@ -154,7 +154,51 @@
   </div>
 </div></section>
 
-<section id="how"><div class="wrap">
+<section id="know"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_know}}</div>
+  <h2>{{h2_know_pre}} <span class="hl">{{h2_know_em}}</span>{{h2_know_post}}</h2>
+  <p class="lead">{{lead_know}}</p>
+  <div class="know-grid">
+    <ol class="know-list">
+      <li><h3>{{k1_h}}</h3><p>{{k1_p}}</p></li>
+      <li><h3>{{k2_h}}</h3><p>{{k2_p}}</p></li>
+      <li><h3>{{k3_h}}</h3><p>{{k3_p}}</p></li>
+      <li><h3>{{k4_h}}</h3><p>{{k4_p}}</p></li>
+    </ol>
+    <div class="kp" role="group" aria-label="{{kp_aria}}">
+      <div class="kp-hd"><b class="kp-n n1">{{kp_title}}</b><span>{{kp_metric}}</span></div>
+      <ol class="kp-rank">
+        <li class="top"><span class="kp-name"><i>01</i><b>{{g_d3_name}}</b><small>{{g_sales}}</small></span><span class="kp-meter"><span class="bar" aria-hidden="true"><u style="width:100%"></u></span><em>+18%</em></span></li>
+        <li><span class="kp-name"><i>02</i><b>{{g_d1_name}}</b><small>{{g_product}}</small></span><span class="kp-meter"><span class="bar" aria-hidden="true"><u style="width:50%"></u></span><em>+9%</em></span></li>
+        <li><span class="kp-name"><i>03</i><b>{{g_d2_name}}</b><small>{{g_ops}}</small></span><span class="kp-meter"><span class="bar" aria-hidden="true"><u style="width:22%"></u></span><em>+4%</em></span></li>
+        <li class="neg"><span class="kp-name"><i>04</i><b>{{g_d5_name}}</b><small>{{g_sales}}</small></span><span class="kp-meter"><span class="bar" aria-hidden="true"><u style="width:17%"></u></span><em>−3%</em></span></li>
+      </ol>
+      <div class="kp-open">
+        <p class="kp-id">DP-0142 · {{g_d3_name}} · {{badge_anchored}}</p>
+        <div class="kp-box">
+          <b class="kp-n n2">{{kp_people}}</b>
+          <dl><dt>{{field_owner}}</dt><dd>{{chip_head}}</dd><dt>{{kp_contrib}}</dt><dd>{{kp_contrib_v}}</dd><dt>{{kp_dissent}}</dt><dd>{{kp_dissent_v}}</dd></dl>
+        </div>
+        <div class="kp-box">
+          <b class="kp-n n3">{{kp_options}}</b>
+          <ul class="kp-opts"><li>{{kp_o1}}</li><li class="on"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{kp_o2}}<span class="sr-only"> ({{kp_chosen}})</span></li><li>{{kp_o3}}</li></ul>
+          <p class="kp-data"><span>{{kp_d1}}</span><span>{{kp_d2}}</span><span>{{kp_d3}}</span></p>
+        </div>
+        <div class="kp-box wide">
+          <b class="kp-n n4">{{lbl_result}}</b>
+          <div class="kp-res">
+            <span>{{kp_expected}}</span><span class="bar exp" aria-hidden="true"><u style="width:83%"></u></span><em>+15%</em>
+            <span>{{kp_actual}}</span><span class="bar" aria-hidden="true"><u style="width:100%"></u></span><em class="hl">+18%</em>
+          </div>
+          <small>{{rp_name}} · Q2 2027</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="hq-note">{{hint_sample}}</p>
+</div></section>
+
+<section id="how" class="band"><div class="wrap">
   <div class="eyebrow">{{eyebrow_how}}</div>
   <h2>{{h2_how}}</h2>
   <p class="lead">{{lead_how}}</p>
@@ -175,7 +219,7 @@
       <header>
         <p class="ex">{{example_label}}</p>
         <h3>{{dp_name}}</h3>
-        <p class="paper-id">DP-014 · {{example_dept}}</p>
+        <p class="paper-id">DP-0147 · {{example_dept}}</p>
         <ul class="paper-meta">
           <li><span>{{field_status}}</span> {{status_open}}</li>
           <li><span>{{field_owner}}</span> {{field_blank}}</li>
@@ -473,7 +517,6 @@
     <div><b>03</b><h3>{{p03_h}}</h3><p>{{p03_p}}</p></div>
     <div><b>04</b><h3>{{p04_h}}</h3><p>{{p04_p}}</p></div>
   </div>
-  <div class="pilotcta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_talk}} <span class="arrow" aria-hidden="true">→</span></a><span>{{pilot_note}}</span></div>
 </div></section>
 
 <section id="faq" class="band"><div class="wrap faqgrid">
@@ -495,7 +538,6 @@
   <div class="eyebrow">{{eyebrow_final}}</div>
   <h2>{{h2_final}}</h2>
   <p class="lead">{{lead_final}}</p>
-  <div class="cta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span class="arrow" aria-hidden="true">→</span></a></div>
 </div></section>
 </main>
 <footer>
