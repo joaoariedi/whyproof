@@ -77,49 +77,32 @@
   <div class="hero-copy">
     <h1><span>Registros auditáveis do porquê de cada decisão.</span></h1>
   </div>
-  <div class="hero-anim" aria-hidden="true">
-    <svg class="scene" viewBox="0 0 480 360" role="presentation">
-      <path class="link l-in" d="M108 78 C 150 78, 170 140, 214 158" fill="none" stroke="#4361FF" stroke-width="2"/>
-      <path class="link l-in" d="M96 176 C 140 176, 170 168, 214 172" fill="none" stroke="#2FD6F0" stroke-width="2"/>
-      <path class="link l-in" d="M112 268 C 155 250, 180 200, 226 178" fill="none" stroke="#B9A6FF" stroke-width="2"/>
-      <path class="link l-chain" d="M250 172 C 310 176, 300 250, 268 274" fill="none" stroke="#FF4D8D" stroke-width="2"/>
-      <path class="link l-result" d="M394 96 C 430 170, 360 240, 272 274" fill="none" stroke="#2FD6F0" stroke-width="2"/>
-      <g class="node dept">
-        <circle cx="78" cy="72" r="26" fill="#4361FF"/>
-        <text x="78" y="118" text-anchor="middle">Área</text>
-      </g>
-      <g class="node person">
-        <circle cx="70" cy="176" r="18" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="4"/>
-        <text x="70" y="216" text-anchor="middle">Pessoa</text>
-      </g>
-      <g class="node proc">
-        <polygon points="73,247.4 88.6,263 73,278.6 57.4,263" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="3"/>
-        <text x="73" y="304" text-anchor="middle">Processo</text>
-      </g>
-      <g class="chain">
-        <line x1="286" y1="292" x2="332" y2="292" stroke="#8C95C7" stroke-width="2"/>
-        <line x1="368" y1="292" x2="414" y2="292" stroke="#8C95C7" stroke-width="2"/>
-        <rect class="block b1" x="250" y="274" width="36" height="36" rx="6"/>
-        <rect class="sealed" x="257" y="281" width="22" height="22" rx="5" fill="#FF4D8D"/>
-        <text class="hash chain-hash" x="242" y="296" text-anchor="end">sha256</text>
-        <rect class="block b2" x="332" y="274" width="36" height="36" rx="6"/>
-        <rect class="block b3" x="414" y="274" width="36" height="36" rx="6"/>
-        <text class="chain-label" x="350" y="334" text-anchor="middle">Solana</text>
-      </g>
-      <g class="drop">
-        <g class="node decision">
-          <rect class="mark" x="214" y="154" width="36" height="36" rx="8" fill="#FF4D8D" stroke="#FF4D8D" stroke-width="2.5"/>
-          <text class="hash node-hash" x="232" y="146" text-anchor="middle">sha256</text>
-          <text class="dlabel" x="232" y="228" text-anchor="middle">Decisão</text>
-        </g>
-      </g>
-      <g class="node result">
-        <circle cx="410" cy="78" r="16" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="4"/>
-        <text x="410" y="52" text-anchor="middle">Resultado</text>
-      </g>
+  <div class="hero-fig">
+    <svg class="scene" width="480" height="390" viewBox="0 0 480 390" role="img" aria-labelledby="hero-fig-title hero-fig-desc">
+      <title id="hero-fig-title">Documento de decisão selado numa cadeia</title>
+      <desc id="hero-fig-desc">Ilustração, não uma transação real. Um documento de decisão registra a questão, os dados, as opções e a decisão. O selo sha256 fica no primeiro bloco de uma cadeia curta.</desc>
+      <rect x="48" y="16" width="292" height="236" rx="16" fill="#12153B" stroke="#8C95C7" stroke-width="1.6"/>
+      <polygon points="292,16 340,16 340,64" fill="#0B0D2A" stroke="#8C95C7" stroke-width="1.6"/>
+      <text x="72" y="72">Questão</text>
+      <line x1="200" y1="66" x2="308" y2="66" stroke="#8C95C7" stroke-width="3" stroke-linecap="round"/>
+      <text x="72" y="118">Dados</text>
+      <line x1="200" y1="112" x2="276" y2="112" stroke="#8C95C7" stroke-width="3" stroke-linecap="round"/>
+      <text x="72" y="164">Opções</text>
+      <line x1="200" y1="158" x2="296" y2="158" stroke="#B9A6FF" stroke-width="3" stroke-linecap="round"/>
+      <rect x="72" y="198" width="18" height="18" rx="4" fill="#FF4D8D"/>
+      <text x="100" y="214">Decisão</text>
+      <rect x="188" y="228" width="128" height="34" rx="8" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="2"/>
+      <text class="hash" x="252" y="251" text-anchor="middle">sha256</text>
+      <path d="M300 262 C 348 280, 327 294, 327 308" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-linecap="round"/>
+      <rect x="308" y="308" width="40" height="40" rx="6" fill="#12153B" stroke="#2FD6F0" stroke-width="2"/>
+      <rect x="318" y="318" width="20" height="20" rx="4" fill="#FF4D8D"/>
+      <line x1="348" y1="328" x2="368" y2="328" stroke="#8C95C7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="368" y="308" width="40" height="40" rx="6" fill="#12153B" stroke="#8C95C7" stroke-width="2"/>
+      <line x1="408" y1="328" x2="428" y2="328" stroke="#8C95C7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="428" y="308" width="40" height="40" rx="6" fill="#12153B" stroke="#8C95C7" stroke-width="2"/>
+      <text class="chain-label" x="388" y="376" text-anchor="middle">Solana</text>
     </svg>
   </div>
-  <p class="sr-only">Ilustração, não uma transação real. Uma área, uma pessoa e um processo se ligam a uma decisão. A decisão é selada com um hash e ancorada numa cadeia. Um resultado volta a ela na data de revisão.</p>
 </div>
 <a class="scroll-cue" href="#record"><span class="sr-only">Rolar para a próxima seção</span><span class="chev" aria-hidden="true"></span></a>
 </section>
