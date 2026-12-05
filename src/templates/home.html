@@ -70,18 +70,65 @@
 
 <main id="top">
 <section class="hero"><div class="wrap">
-  <h1><span>{{hero_title}}</span></h1>
-  <p class="lead">{{hero_support}}</p>
+  <div class="hero-copy">
+    <h1><span>{{hero_title}}</span></h1>
+  </div>
+  <div class="hero-anim" aria-hidden="true">
+    <svg class="scene" viewBox="0 0 480 360" role="presentation">
+      <path class="link l-dept" d="M108 78 C 150 78, 170 140, 214 158" fill="none" stroke="#4361FF" stroke-width="2"/>
+      <path class="link l-person" d="M96 176 C 140 176, 170 168, 214 172" fill="none" stroke="#2FD6F0" stroke-width="2"/>
+      <path class="link l-proc" d="M112 268 C 155 250, 180 200, 214 186" fill="none" stroke="#B9A6FF" stroke-width="2"/>
+      <path class="link l-result" d="M392 96 C 340 120, 290 150, 252 168" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-dasharray="4 5"/>
+      <g class="node dept">
+        <circle cx="78" cy="72" r="26" fill="#4361FF"/>
+        <text x="78" y="118" text-anchor="middle">{{anim_dept}}</text>
+      </g>
+      <g class="node person">
+        <circle cx="70" cy="176" r="18" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="4"/>
+        <text x="70" y="216" text-anchor="middle">{{anim_person}}</text>
+      </g>
+      <g class="node proc">
+        <rect x="62" y="252" width="22" height="22" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="3" transform="rotate(45 73 263)"/>
+        <text x="73" y="304" text-anchor="middle">{{anim_process}}</text>
+      </g>
+      <g class="chain">
+        <line x1="286" y1="292" x2="332" y2="292" stroke="#8C95C7" stroke-width="2"/>
+        <line x1="368" y1="292" x2="414" y2="292" stroke="#8C95C7" stroke-width="2"/>
+        <rect class="block b1" x="250" y="274" width="36" height="36" rx="6"/>
+        <rect class="sealed" x="257" y="281" width="22" height="22" rx="5" fill="#FF4D8D"/>
+        <text class="hash chain-hash" x="268" y="266" text-anchor="middle">sha256</text>
+        <rect class="block b2" x="332" y="274" width="36" height="36" rx="6"/>
+        <rect class="block b3" x="414" y="274" width="36" height="36" rx="6"/>
+        <text class="chain-label" x="350" y="334" text-anchor="middle">{{anim_anchor}}</text>
+      </g>
+      <g class="drop">
+        <g class="node decision">
+          <rect x="214" y="154" width="36" height="36" rx="8" fill="#FF4D8D"/>
+          <text class="hash" x="232" y="146" text-anchor="middle">sha256</text>
+          <text class="dlabel" x="232" y="228" text-anchor="middle">{{anim_decision}}</text>
+        </g>
+      </g>
+      <g class="node result">
+        <circle cx="410" cy="78" r="16" fill="#0B0D2A" stroke="#2FD6F0" stroke-width="4"/>
+        <text x="410" y="52" text-anchor="middle">{{anim_result}}</text>
+      </g>
+    </svg>
+  </div>
+  <p class="sr-only">{{anim_desc}}</p>
+</div>
+<a class="scroll-cue" href="#record"><span class="sr-only">{{scroll_cue}}</span><span class="chev" aria-hidden="true"></span></a>
+</section>
+
+<section class="record" id="record"><div class="wrap record-intro">
+  <h2>{{hero_support}}</h2>
+  <p class="lead">{{lead_hero}}</p>
   <div class="cta">
     <a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span class="arrow" aria-hidden="true">→</span></a>
     <a class="btn ghost" href="#how">{{cta_how}}</a>
   </div>
-</div></section>
-
-<section class="record" aria-labelledby="record-title"><div class="wrap record-grid">
+</div>
+<div class="wrap record-grid">
   <div>
-    <h2 id="record-title" class="sr-only">{{record_title}}</h2>
-    <p class="lead">{{lead_hero}}</p>
     <div class="note"><span>{{note1}}</span><span>{{note2}}</span><span>{{note3}}</span></div>
   </div>
   <div class="chain-stack" role="group" aria-label="{{aria_chain}}">

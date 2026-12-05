@@ -37,6 +37,25 @@
   });
 
   window.addEventListener("resize", function () {
-    if (window.matchMedia("(min-width: 1021px)").matches) setOpen(false);
+    if (window.matchMedia("(min-width: 1201px)").matches) setOpen(false);
   });
+
+  var scene = document.querySelector(".hero-anim");
+  if (!scene) return;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var onScreen = true;
+  function syncScene() {
+    var play = !reduce.matches && !document.hidden && onScreen;
+    scene.classList.toggle("is-playing", play);
+  }
+  if ("IntersectionObserver" in window) {
+    var watch = new IntersectionObserver(function (entries) {
+      onScreen = entries[0].isIntersecting;
+      syncScene();
+    }, { threshold: 0.2 });
+    watch.observe(scene);
+  }
+  document.addEventListener("visibilitychange", syncScene);
+  if (reduce.addEventListener) reduce.addEventListener("change", syncScene);
+  syncScene();
 })();
