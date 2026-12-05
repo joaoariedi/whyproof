@@ -79,10 +79,11 @@
   </div>
   <div class="hero-anim" aria-hidden="true">
     <svg class="scene" viewBox="0 0 480 360" role="presentation">
-      <path class="link l-in" pathLength="100" d="M108 78 C 150 78, 170 140, 214 158" fill="none" stroke="#4361FF" stroke-width="2"/>
-      <path class="link l-in" pathLength="100" d="M96 176 C 140 176, 170 168, 214 172" fill="none" stroke="#2FD6F0" stroke-width="2"/>
-      <path class="link l-in" pathLength="100" d="M112 268 C 155 250, 180 200, 214 186" fill="none" stroke="#B9A6FF" stroke-width="2"/>
-      <path class="link l-result" pathLength="100" d="M394 96 C 430 170, 360 240, 272 274" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-dasharray="4 5"/>
+      <path class="link l-in" d="M108 78 C 150 78, 170 140, 214 158" fill="none" stroke="#4361FF" stroke-width="2"/>
+      <path class="link l-in" d="M96 176 C 140 176, 170 168, 214 172" fill="none" stroke="#2FD6F0" stroke-width="2"/>
+      <path class="link l-in" d="M112 268 C 155 250, 180 200, 226 178" fill="none" stroke="#B9A6FF" stroke-width="2"/>
+      <path class="link l-chain" d="M250 172 C 310 176, 300 250, 268 274" fill="none" stroke="#FF4D8D" stroke-width="2"/>
+      <path class="link l-result" d="M394 96 C 430 170, 360 240, 272 274" fill="none" stroke="#2FD6F0" stroke-width="2"/>
       <g class="node dept">
         <circle cx="78" cy="72" r="26" fill="#4361FF"/>
         <text x="78" y="118" text-anchor="middle">Área</text>
@@ -92,7 +93,7 @@
         <text x="70" y="216" text-anchor="middle">Pessoa</text>
       </g>
       <g class="node proc">
-        <rect x="62" y="252" width="22" height="22" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="3" transform="rotate(45 73 263)"/>
+        <polygon points="73,247.4 88.6,263 73,278.6 57.4,263" fill="#0B0D2A" stroke="#B9A6FF" stroke-width="3"/>
         <text x="73" y="304" text-anchor="middle">Processo</text>
       </g>
       <g class="chain">
@@ -100,7 +101,7 @@
         <line x1="368" y1="292" x2="414" y2="292" stroke="#8C95C7" stroke-width="2"/>
         <rect class="block b1" x="250" y="274" width="36" height="36" rx="6"/>
         <rect class="sealed" x="257" y="281" width="22" height="22" rx="5" fill="#FF4D8D"/>
-        <text class="hash chain-hash" x="268" y="266" text-anchor="middle">sha256</text>
+        <text class="hash chain-hash" x="242" y="296" text-anchor="end">sha256</text>
         <rect class="block b2" x="332" y="274" width="36" height="36" rx="6"/>
         <rect class="block b3" x="414" y="274" width="36" height="36" rx="6"/>
         <text class="chain-label" x="350" y="334" text-anchor="middle">Solana</text>
