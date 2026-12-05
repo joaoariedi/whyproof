@@ -39,35 +39,4 @@
   window.addEventListener("resize", function () {
     if (window.matchMedia("(min-width: 1201px)").matches) setOpen(false);
   });
-
-  var scene = document.querySelector(".hero-anim");
-  if (!scene) return;
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var hero = scene.closest(".hero") || scene;
-  function heroInView() {
-    var rect = hero.getBoundingClientRect();
-    var view = window.innerHeight || document.documentElement.clientHeight || 0;
-    return rect.bottom > 0 && rect.top < view;
-  }
-  function syncScene() {
-    var play = !reduce.matches && document.visibilityState !== "hidden" && heroInView();
-    if (play) hero.classList.add("is-playing");
-    else hero.classList.remove("is-playing");
-  }
-  syncScene();
-  window.addEventListener("load", syncScene);
-  window.addEventListener("pageshow", syncScene);
-  document.addEventListener("visibilitychange", syncScene);
-  if (reduce.addEventListener) reduce.addEventListener("change", syncScene);
-  if ("IntersectionObserver" in window) {
-    var watch = new IntersectionObserver(function (entries) {
-      var visible = false;
-      for (var i = 0; i < entries.length; i++) {
-        if (entries[i].isIntersecting) visible = true;
-      }
-      if (!visible && !heroInView()) hero.classList.remove("is-playing");
-      else syncScene();
-    }, { threshold: 0 });
-    watch.observe(hero);
-  }
 })();

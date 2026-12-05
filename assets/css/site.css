@@ -125,12 +125,10 @@ section h2 { font-size: clamp(30px, 4.4vw, 48px); margin: 14px 0 18px; max-width
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-.hero-anim { height: min(420px, 52vh); }
-.hero-anim .scene { width: 100%; height: 100%; overflow: visible; }
-.hero-anim text { fill: #E9EEFF; font: 600 18px Sora, sans-serif; }
-.hero-anim .hash, .hero-anim .chain-label { fill: #2FD6F0; font: 500 16px "Geist Mono", ui-monospace, monospace; }
-.hero-anim .block { fill: rgba(67, 97, 255, .16); stroke: #8C95C7; stroke-width: 1.6; }
-.hero-anim .link { stroke-linecap: round; stroke-dasharray: none; stroke-dashoffset: 0; }
+.hero-fig { height: min(420px, 52vh); }
+.hero-fig .scene { width: 100%; height: 100%; }
+.hero-fig text { fill: #E9EEFF; font: 600 22px Sora, sans-serif; }
+.hero-fig .hash, .hero-fig .chain-label { fill: #2FD6F0; font: 500 20px "Geist Mono", ui-monospace, monospace; }
 .scroll-cue {
   position: absolute;
   left: 50%;
@@ -441,53 +439,6 @@ footer small {
 .enforce li { color: var(--lav); font-size: 15.5px; padding: 14px 0 14px 28px; border-top: 1px solid var(--line); position: relative; }
 .enforce li::before { content: ""; position: absolute; left: 0; top: 18px; width: 12px; height: 12px; border-radius: 3px; background: var(--mag); }
 
-/* Static sealed illustration. Plain strokes, no pathLength and no dash pattern, so iOS draws the whole link. */
-.hero-anim .l-result,
-.hero-anim .l-chain { opacity: 1; }
-.hero-anim .sealed, .hero-anim .chain-hash, .hero-anim .result { opacity: 1; }
-.hero-anim .node-hash { opacity: 0; }
-.hero-anim .mark { fill-opacity: 0.4; }
-.hero-anim .block { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
-
-.hero.is-playing .l-result,
-.hero.is-playing .result { animation: result-in 16s linear infinite; }
-.hero.is-playing .sealed,
-.hero.is-playing .chain-hash { animation: seal-in 16s linear infinite; }
-.hero.is-playing .node-hash { animation: hash-on-node 16s linear infinite; }
-.hero.is-playing .mark { animation: decision-fill 16s linear infinite; }
-.hero.is-playing .block { animation: block-glow 16s linear infinite; }
-.hero.is-playing .scroll-cue .chev { animation: cue-bob 1.8s ease-in-out infinite; }
-
-@keyframes result-in {
-  0%, 12% { opacity: 1; }
-  20%, 62% { opacity: 0; }
-  74%, 100% { opacity: 1; }
-}
-@keyframes seal-in {
-  0%, 12% { opacity: 1; }
-  20%, 50% { opacity: 0; }
-  64%, 100% { opacity: 1; }
-}
-@keyframes hash-on-node {
-  0%, 38% { opacity: 0; }
-  46%, 54% { opacity: 1; }
-  64%, 100% { opacity: 0; }
-}
-@keyframes decision-fill {
-  0%, 12% { fill-opacity: 0.4; }
-  22%, 52% { fill-opacity: 1; }
-  64%, 100% { fill-opacity: 0.4; }
-}
-@keyframes block-glow {
-  0%, 12% { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
-  22%, 56% { fill: rgba(67, 97, 255, .1); stroke: #8C95C7; }
-  68%, 100% { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
-}
-@keyframes cue-bob {
-  0%, 100% { transform: translateY(0) rotate(45deg); }
-  50% { transform: translateY(6px) rotate(45deg); }
-}
-
 @media (max-width: 1200px) {
   .nav-toggle { display: inline-flex; order: 3; }
   .nav-end { order: 2; margin-left: auto; }
@@ -549,8 +500,8 @@ footer small {
     min-height: 0;
   }
   .hero h1 { font-size: clamp(28px, 7.4vw, 36px); }
-  .hero-anim { height: auto; width: 100%; }
-  .hero-anim .scene { width: 100%; height: auto; display: block; aspect-ratio: 480 / 360; }
+  .hero-fig { height: auto; width: 100%; }
+  .hero-fig .scene { width: 100%; height: auto; display: block; aspect-ratio: 480 / 390; }
   .steps, .views, .pilot, .who { grid-template-columns: 1fr; }
   .pilot div { border-right: 0; border-bottom: 1px solid var(--line); }
   .pilot div:last-child { border-bottom: 0; }
