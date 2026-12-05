@@ -27,15 +27,16 @@ assets/og.png              Open Graph / Twitter card image
 src/locales/en.json        English copy
 src/locales/pt-BR.json     Brazilian Portuguese copy
 src/templates/             Shared HTML for the landing page and the 404
-src/build.py               Writes the four pages and sitemap.xml
+src/site.json              Public origin used for canonical, Open Graph, hreflang, sitemap and robots.txt
+src/build.py               Writes the four pages, sitemap.xml and robots.txt
 .github/workflows/pages.yml
 ```
 
-Paths are relative, so the same files work at `https://joaoariedi.github.io/whyproof/` and, later, at a domain root. There is no CNAME file. `hreflang` alternates (`en`, `pt-BR`, `x-default`) use the same relative paths.
+Stylesheet, script and image paths stay relative, so a local preview works without the public host. Canonical URLs, Open Graph, `hreflang`, the sitemap and `robots.txt` use the origin in `src/site.json` (default `https://joaoariedi.github.io/whyproof`). Change that one value when a custom domain replaces GitHub Pages. There is no CNAME file.
 
 ## Languages
 
-Copy lives in `src/locales/en.json` and `src/locales/pt-BR.json`. Both files use the same keys. The HTML structure lives once, in `src/templates/`. Product terms stay consistent in Portuguese: a decision paper is a documento de decisão, and the decision score is the nota de decisão.
+Copy lives in `src/locales/en.json` and `src/locales/pt-BR.json`. Both files use the same keys. The HTML structure lives once, in `src/templates/`. The two documents are the Decision Paper and the Results Paper. In Portuguese those names are Documento de Decisão and Documento de Resultados. The decision score is the nota de decisão.
 
 After editing copy or structure, regenerate the pages:
 
@@ -81,4 +82,4 @@ Do not add a CNAME until a domain exists. The workflow does not change repositor
 - Run trademark searches on the name WhyProof (it is a working name).
 - Buy a domain only when you are ready, then decide whether to add a CNAME.
 - Enable GitHub Pages as described above.
-- Social cards use a relative image path (`assets/og.png`). After the public URL is known, prefix `og:image` and `twitter:image` with that origin so crawlers that ignore relative images still pick it up.
+- When the public site moves off GitHub Pages, set `origin` in `src/site.json` and regenerate the pages.

@@ -6,13 +6,15 @@
 {{base_script}}{{hreflang}}
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
 <meta name="theme-color" content="#0B0D2A">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
-<meta property="og:image" content="{{asset}}assets/og.png">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{og_image}}">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
@@ -22,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{title}}">
 <meta name="twitter:description" content="{{description}}">
-<meta name="twitter:image" content="{{asset}}assets/og.png">
+<meta name="twitter:image" content="{{og_image}}">
 <meta name="twitter:image:alt" content="{{og_alt}}">
 <link rel="icon" href="{{asset}}favicon.ico" sizes="any">
 <link rel="icon" href="{{asset}}favicon/favicon.svg" type="image/svg+xml">
@@ -48,6 +50,7 @@
       <ul id="site-nav">
         <li><a href="#problem">{{nav_problem}}</a></li>
         <li><a href="#how">{{nav_how}}</a></li>
+        <li><a href="#method">{{nav_method}}</a></li>
         <li><a href="#graph">{{nav_graph}}</a></li>
         <li><a href="#who">{{nav_who}}</a></li>
         <li><a href="#trust">{{nav_trust}}</a></li>
@@ -67,14 +70,18 @@
 
 <main id="top">
 <section class="hero"><div class="wrap">
+  <h1><span>{{hero_title}}</span></h1>
+  <p class="lead">{{hero_support}}</p>
+  <div class="cta">
+    <a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn ghost" href="#how">{{cta_how}}</a>
+  </div>
+</div></section>
+
+<section class="record" aria-labelledby="record-title"><div class="wrap record-grid">
   <div>
-    <div class="eyebrow">{{eyebrow_hero}}</div>
-    <h1><span>{{tagline}}</span></h1>
+    <h2 id="record-title" class="sr-only">{{record_title}}</h2>
     <p class="lead">{{lead_hero}}</p>
-    <div class="cta">
-      <a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span aria-hidden="true">→</span></a>
-      <a class="btn ghost" href="#how">{{cta_how}}</a>
-    </div>
     <div class="note"><span>{{note1}}</span><span>{{note2}}</span><span>{{note3}}</span></div>
   </div>
   <div class="chain-stack" role="group" aria-label="{{aria_chain}}">
@@ -113,6 +120,77 @@
   </div>
 </div></section>
 
+<section id="method"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_method}}</div>
+  <h2>{{h2_method}}</h2>
+  <p class="lead">{{lead_method}}</p>
+  <div class="papers">
+    <article class="paper paper-decision">
+      <header>
+        <p class="ex">{{example_label}}</p>
+        <h3>{{dp_name}}</h3>
+        <p class="paper-id">DP-014 · {{example_dept}}</p>
+        <ul class="paper-meta">
+          <li><span>{{field_status}}</span> {{status_open}}</li>
+          <li><span>{{field_owner}}</span> {{field_blank}}</li>
+          <li><span>{{field_review}}</span> {{field_blank}}</li>
+        </ul>
+      </header>
+      <ol class="paper-secs">
+        <li><h4>{{d1_h}}</h4><p>{{d1_p}}</p></li>
+        <li><h4>{{d2_h}}</h4><p>{{d2_p}}</p></li>
+        <li><h4>{{d3_h}}</h4><p>{{d3_p}}</p></li>
+        <li><h4>{{d4_h}}</h4><p>{{d4_p}}</p></li>
+        <li><h4>{{d5_h}}</h4><p>{{d5_p}}</p></li>
+        <li><h4>{{d6_h}}</h4><p>{{d6_p}}</p></li>
+        <li><h4>{{d7_h}}</h4><p>{{d7_p}}</p></li>
+      </ol>
+    </article>
+    <p class="paper-link"><span class="line" aria-hidden="true"></span>{{link_caption}}<span class="line" aria-hidden="true"></span></p>
+    <article class="paper paper-results">
+      <header>
+        <p class="ex">{{example_label}}</p>
+        <h3>{{rp_name}}</h3>
+        <p class="paper-id">{{rp_linked}}</p>
+        <ul class="paper-meta">
+          <li><span>{{field_review}}</span> {{field_blank}}</li>
+          <li><span>{{field_author}}</span> {{field_blank}}</li>
+        </ul>
+      </header>
+      <ol class="paper-secs">
+        <li><h4>{{r1_h}}</h4><p>{{r1_p}}</p></li>
+        <li><h4>{{r2_h}}</h4><p>{{r2_p}}</p></li>
+        <li><h4>{{r3_h}}</h4><p>{{r3_p}}</p></li>
+        <li><h4>{{r4_h}}</h4><p>{{r4_p}}</p></li>
+        <li><h4>{{r5_h}}</h4><p>{{r5_p}}</p></li>
+        <li><h4>{{r6_h}}</h4><p>{{r6_p}}</p></li>
+      </ol>
+    </article>
+  </div>
+  <div class="method-split">
+    <div>
+      <h3>{{gate_h}}</h3>
+      <p class="lead">{{gate_lead}}</p>
+      <ol class="gate-loop">
+        <li class="g-miss"><strong>{{g1_h}}</strong><span>{{g1_p}}</span></li>
+        <li class="g-block"><strong>{{g2_h}}</strong><span>{{g2_p}}</span></li>
+        <li class="g-act"><strong>{{g3_h}}</strong><span>{{g3_p}}</span></li>
+        <li class="g-ready"><strong>{{g4_h}}</strong><span>{{g4_p}}</span></li>
+      </ol>
+    </div>
+    <div class="enforce">
+      <h3>{{enforce_h}}</h3>
+      <ul>
+        <li>{{e1}}</li>
+        <li>{{e2}}</li>
+        <li>{{e3}}</li>
+        <li>{{e4}}</li>
+        <li>{{e5}}</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
 <section id="graph" class="band"><div class="wrap">
   <div class="eyebrow">{{eyebrow_graph}}</div>
   <h2>{{h2_graph}}</h2>
@@ -126,7 +204,7 @@
       <span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15H28" stroke="#8C95C7" stroke-width="2" stroke-dasharray="3 4"/></svg>{{leg_tag}}</span>
       <span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15H28" stroke="#FF4D8D" stroke-width="3" stroke-linecap="round"/></svg>{{leg_chain}}</span>
     </div>
-    <div class="scroll">
+    <div class="scroll-wrap"><div class="scroll">
     <svg class="graph" viewBox="0 0 1040 600" role="figure" aria-label="{{g_aria}}">
     <defs>
     <filter id="igglow" x="-80%" y="-80%" width="260%" height="260%">
@@ -259,7 +337,7 @@
     <text x="920" y="178" fill="#E9EEFF" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">{{g_d5_name}}</text>
     </g>
     </svg>
-    </div>
+    </div></div>
     <div class="hint">{{hint_sample}} <span class="dsk">{{hint_desktop}}</span><span class="mob">{{hint_mobile}}</span></div>
   </div>
   <div class="views">
@@ -349,7 +427,7 @@
     <div><b>03</b><h3>{{p03_h}}</h3><p>{{p03_p}}</p></div>
     <div><b>04</b><h3>{{p04_h}}</h3><p>{{p04_p}}</p></div>
   </div>
-  <div class="pilotcta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_talk}} <span aria-hidden="true">→</span></a><span>{{pilot_note}}</span></div>
+  <div class="pilotcta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_talk}} <span class="arrow" aria-hidden="true">→</span></a><span>{{pilot_note}}</span></div>
 </div></section>
 
 <section id="faq" class="band"><div class="wrap faqgrid">
@@ -371,7 +449,7 @@
   <div class="eyebrow">{{eyebrow_final}}</div>
   <h2>{{h2_final}}</h2>
   <p class="lead">{{lead_final}}</p>
-  <div class="cta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span aria-hidden="true">→</span></a></div>
+  <div class="cta"><a class="btn primary" data-contact="pilot" href="#pilot">{{cta_conversation}} <span class="arrow" aria-hidden="true">→</span></a></div>
 </div></section>
 </main>
 <footer>
@@ -383,6 +461,7 @@
     <nav aria-label="{{aria_footer}}">
       <a href="#problem">{{nav_problem}}</a>
       <a href="#how">{{nav_how}}</a>
+      <a href="#method">{{nav_method}}</a>
       <a href="#graph">{{nav_graph}}</a>
       <a href="#trust">{{nav_trust}}</a>
       <a href="#pilot">{{nav_pilot}}</a>

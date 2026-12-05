@@ -30,7 +30,7 @@ jobs:
       - name: Confirm generated pages match the locales
         run: |
           python3 src/build.py
-          git diff --exit-code -- index.html 404.html pt-br sitemap.xml
+          git diff --exit-code -- index.html 404.html pt-br sitemap.xml robots.txt
 
       - name: Assemble site
         run: |
