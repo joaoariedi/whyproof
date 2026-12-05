@@ -32,6 +32,7 @@
 <link rel="icon" href="{{asset}}favicon/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="{{asset}}favicon/apple-touch-icon.png">
 <link rel="manifest" href="{{asset}}site.webmanifest">
+<link rel="preload" href="{{asset}}assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{asset}}assets/css/fonts.css">
 <link rel="stylesheet" href="{{asset}}assets/css/base.css">
 <link rel="stylesheet" href="{{asset}}assets/css/site.css">
@@ -75,10 +76,10 @@
   </div>
   <div class="hero-anim" aria-hidden="true">
     <svg class="scene" viewBox="0 0 480 360" role="presentation">
-      <path class="link l-dept" d="M108 78 C 150 78, 170 140, 214 158" fill="none" stroke="#4361FF" stroke-width="2"/>
-      <path class="link l-person" d="M96 176 C 140 176, 170 168, 214 172" fill="none" stroke="#2FD6F0" stroke-width="2"/>
-      <path class="link l-proc" d="M112 268 C 155 250, 180 200, 214 186" fill="none" stroke="#B9A6FF" stroke-width="2"/>
-      <path class="link l-result" d="M392 96 C 340 120, 290 150, 252 168" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-dasharray="4 5"/>
+      <path class="link l-in" pathLength="100" d="M108 78 C 150 78, 170 140, 214 158" fill="none" stroke="#4361FF" stroke-width="2"/>
+      <path class="link l-in" pathLength="100" d="M96 176 C 140 176, 170 168, 214 172" fill="none" stroke="#2FD6F0" stroke-width="2"/>
+      <path class="link l-in" pathLength="100" d="M112 268 C 155 250, 180 200, 214 186" fill="none" stroke="#B9A6FF" stroke-width="2"/>
+      <path class="link l-result" pathLength="100" d="M394 96 C 430 170, 360 240, 272 274" fill="none" stroke="#2FD6F0" stroke-width="2" stroke-dasharray="4 5"/>
       <g class="node dept">
         <circle cx="78" cy="72" r="26" fill="#4361FF"/>
         <text x="78" y="118" text-anchor="middle">{{anim_dept}}</text>
@@ -103,8 +104,8 @@
       </g>
       <g class="drop">
         <g class="node decision">
-          <rect x="214" y="154" width="36" height="36" rx="8" fill="#FF4D8D"/>
-          <text class="hash" x="232" y="146" text-anchor="middle">sha256</text>
+          <rect class="mark" x="214" y="154" width="36" height="36" rx="8" fill="#FF4D8D" stroke="#FF4D8D" stroke-width="2.5"/>
+          <text class="hash node-hash" x="232" y="146" text-anchor="middle">sha256</text>
           <text class="dlabel" x="232" y="228" text-anchor="middle">{{anim_decision}}</text>
         </g>
       </g>
