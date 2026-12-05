@@ -127,10 +127,10 @@ section h2 { font-size: clamp(30px, 4.4vw, 48px); margin: 14px 0 18px; max-width
 }
 .hero-anim { height: min(420px, 52vh); }
 .hero-anim .scene { width: 100%; height: 100%; overflow: visible; }
-.hero-anim text { fill: #E9EEFF; font: 600 15px Sora, sans-serif; }
-.hero-anim .hash, .hero-anim .chain-label { fill: #2FD6F0; font: 500 13px "Geist Mono", ui-monospace, monospace; }
+.hero-anim text { fill: #E9EEFF; font: 600 18px Sora, sans-serif; }
+.hero-anim .hash, .hero-anim .chain-label { fill: #2FD6F0; font: 500 16px "Geist Mono", ui-monospace, monospace; }
 .hero-anim .block { fill: rgba(67, 97, 255, .16); stroke: #8C95C7; stroke-width: 1.6; }
-.hero-anim .link { stroke-linecap: round; }
+.hero-anim .link { stroke-linecap: round; stroke-dasharray: none; stroke-dashoffset: 0; }
 .scroll-cue {
   position: absolute;
   left: 50%;
@@ -441,15 +441,14 @@ footer small {
 .enforce li { color: var(--lav); font-size: 15.5px; padding: 14px 0 14px 28px; border-top: 1px solid var(--line); position: relative; }
 .enforce li::before { content: ""; position: absolute; left: 0; top: 18px; width: 12px; height: 12px; border-radius: 3px; background: var(--mag); }
 
-/* Static sealed illustration. This is what shows with no JavaScript and with reduced motion. */
-.hero-anim .l-in { stroke-dasharray: 100; stroke-dashoffset: 0; }
-.hero-anim .l-result { opacity: 1; }
+/* Static sealed illustration. Plain strokes, no pathLength and no dash pattern, so iOS draws the whole link. */
+.hero-anim .l-result,
+.hero-anim .l-chain { opacity: 1; }
 .hero-anim .sealed, .hero-anim .chain-hash, .hero-anim .result { opacity: 1; }
 .hero-anim .node-hash { opacity: 0; }
-.hero-anim .mark { fill-opacity: 0.22; }
+.hero-anim .mark { fill-opacity: 0.4; }
 .hero-anim .block { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
 
-.hero.is-playing .l-in { animation: draw-in 16s linear infinite; }
 .hero.is-playing .l-result,
 .hero.is-playing .result { animation: result-in 16s linear infinite; }
 .hero.is-playing .sealed,
@@ -459,11 +458,6 @@ footer small {
 .hero.is-playing .block { animation: block-glow 16s linear infinite; }
 .hero.is-playing .scroll-cue .chev { animation: cue-bob 1.8s ease-in-out infinite; }
 
-@keyframes draw-in {
-  0%, 12% { stroke-dashoffset: 0; }
-  24% { stroke-dashoffset: 100; }
-  40%, 100% { stroke-dashoffset: 0; }
-}
 @keyframes result-in {
   0%, 12% { opacity: 1; }
   20%, 62% { opacity: 0; }
@@ -480,9 +474,9 @@ footer small {
   64%, 100% { opacity: 0; }
 }
 @keyframes decision-fill {
-  0%, 12% { fill-opacity: 0.22; }
+  0%, 12% { fill-opacity: 0.4; }
   22%, 52% { fill-opacity: 1; }
-  64%, 100% { fill-opacity: 0.22; }
+  64%, 100% { fill-opacity: 0.4; }
 }
 @keyframes block-glow {
   0%, 12% { fill: rgba(47, 214, 240, .28); stroke: #2FD6F0; }
@@ -536,14 +530,27 @@ footer small {
   .wrap { width: min(1180px, 100% - 32px); }
   section { padding: 76px 0; }
   .hero {
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: calc(100vh - 68px);
     min-height: calc(100svh - 68px);
+    max-height: calc(100vh - 68px);
     max-height: calc(100svh - 68px);
-    padding: 28px 0 12px;
+    padding: 0;
   }
-  .hero .wrap { width: min(1180px, 100% - 32px); gap: 8px; }
+  .hero .wrap {
+    width: min(1180px, 100% - 32px);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 14px;
+    min-height: 0;
+  }
   .hero h1 { font-size: clamp(28px, 7.4vw, 36px); }
-  .hero-anim { height: min(200px, 32svh); }
+  .hero-anim { height: auto; width: 100%; }
+  .hero-anim .scene { width: 100%; height: auto; display: block; aspect-ratio: 480 / 360; }
   .steps, .views, .pilot, .who { grid-template-columns: 1fr; }
   .pilot div { border-right: 0; border-bottom: 1px solid var(--line); }
   .pilot div:last-child { border-bottom: 0; }
