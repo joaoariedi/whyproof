@@ -127,8 +127,8 @@ section h2 { font-size: clamp(30px, 4.4vw, 48px); margin: 14px 0 18px; max-width
 }
 .hero-fig { height: min(420px, 52vh); }
 .hero-fig .scene { width: 100%; height: 100%; }
-.hero-fig text { fill: #E9EEFF; font: 600 22px Sora, sans-serif; }
-.hero-fig .hash, .hero-fig .chain-label { fill: #2FD6F0; font: 500 20px "Geist Mono", ui-monospace, monospace; }
+.hero-fig text { fill: #E9EEFF; font-family: Sora, system-ui, -apple-system, sans-serif; font-weight: 600; font-size: 22px; }
+.hero-fig text[fill="#2FD6F0"] { fill: #2FD6F0; font-family: "Geist Mono", ui-monospace, Menlo, monospace; font-weight: 500; font-size: 20px; }
 .scroll-cue {
   position: absolute;
   left: 50%;
