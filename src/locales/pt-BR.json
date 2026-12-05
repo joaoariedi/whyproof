@@ -276,5 +276,13 @@
   "e2": "Dado ausente gera ações de informação rastreadas, e elas bloqueiam a decisão.",
   "e3": "Toda decisão precisa de resultados esperados mensuráveis e de uma data de revisão.",
   "e4": "Na data de revisão, um Documento de Resultados é criado e vinculado, e a nota de decisão fica aberta até ele ser registrado.",
-  "e5": "Um documento não pode ser editado depois de ancorado. Mudanças viram uma nova versão na cadeia."
+  "e5": "Um documento não pode ser editado depois de ancorado. Mudanças viram uma nova versão na cadeia.",
+  "anim_dept": "Área",
+  "anim_person": "Pessoa",
+  "anim_process": "Processo",
+  "anim_decision": "Decisão",
+  "anim_result": "Resultado",
+  "anim_anchor": "Solana",
+  "anim_desc": "Ilustração, não uma transação real. Uma área, uma pessoa e um processo se ligam a uma decisão. A decisão é selada com um hash e ancorada numa cadeia. Um resultado volta a ela na data de revisão.",
+  "scroll_cue": "Rolar para a próxima seção"
 }
