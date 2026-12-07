@@ -52,6 +52,7 @@
         <li><a href="#problem">{{nav_problem}}</a></li>
         <li><a href="#how">{{nav_how}}</a></li>
         <li><a href="#method">{{nav_method}}</a></li>
+        <li><a href="#deciders">{{nav_deciders}}</a></li>
         <li><a href="#graph">{{nav_graph}}</a></li>
         <li><a href="#who">{{nav_who}}</a></li>
         <li><a href="#trust">{{nav_trust}}</a></li>
@@ -80,8 +81,21 @@
   </div>
   <div class="hero-fig" role="group" aria-label="{{hq_aria}}">
     <div class="hq">
-      <div class="hq-who"><span class="hq-avs" aria-hidden="true"><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i></span><span>{{hq_who}}</span></div>
+      <div class="hq-who"><span class="hq-avs" aria-hidden="true"><i><svg viewBox="0 0 16 16" fill="none" stroke="#B9A6FF" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i><i><svg viewBox="0 0 16 16" fill="none" stroke="#2FD6F0" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i><i><svg viewBox="0 0 16 16" fill="none" stroke="#FF7AA8" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i><i><svg viewBox="0 0 16 16" fill="none" stroke="#E9EEFF" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="2.6"/><path d="M3 14c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/></svg></i></span><span>{{hq_who}}</span></div>
       <p class="hq-q">{{hq_question}}</p>
+      <div class="hq-decider">
+        <svg viewBox="0 0 168 36" width="168" height="36" aria-hidden="true">
+          <circle cx="14" cy="12" r="4.2" fill="none" stroke="#E9EEFF" stroke-width="1.7"/>
+          <path d="M6 28c1.1-4.2 4-6.4 8-6.4s6.9 2.2 8 6.4" fill="none" stroke="#E9EEFF" stroke-width="1.7" stroke-linecap="round"/>
+          <rect x="40" y="8" width="14" height="14" rx="2" fill="none" stroke="#2FD6F0" stroke-width="1.7"/>
+          <path d="M44 4v4M50 4v4M44 22v4M50 22v4M36 12h4M36 18h4M54 12h4M54 18h4" fill="none" stroke="#2FD6F0" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M26 16H78" fill="none" stroke="#8C95C7" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M58 16H78" fill="none" stroke="#8C95C7" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M78 16H112" fill="none" stroke="#8C95C7" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="112" y="6" width="22" height="22" rx="5" fill="#FF4D8D"/>
+        </svg>
+        <span>{{hq_decider}}</span>
+      </div>
     </div>
     <div class="hq-branch" aria-hidden="true"><i class="stem"></i><i class="arm-l"></i><i class="arm-r"></i><i class="drop-l"></i><i class="drop-r"></i></div>
     <div class="hq-cards">
@@ -93,10 +107,10 @@
           <span class="hcard-lbl">{{lbl_process}}</span><span class="bar proc" aria-hidden="true"><u style="width:18%"></u></span><span class="hcard-val">{{tag_weak}}</span>
         </div>
         <ul class="hcard-list">
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p1}}</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p2}}</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p3}}</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p4}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#FF7AA8" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p1}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#FF7AA8" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p2}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#FF7AA8" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p3}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#FF7AA8" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>{{hc_p4}}</li>
         </ul>
         <p class="hcard-verdict">{{hc_poor_verdict}}</p>
       </article>
@@ -108,10 +122,10 @@
           <span class="hcard-lbl">{{lbl_process}}</span><span class="bar proc" aria-hidden="true"><u style="width:88%"></u></span><span class="hcard-val">{{tag_strong}}</span>
         </div>
         <ul class="hcard-list">
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g1}}</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g2}}</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g3}}</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g4}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#2FD6F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g1}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#2FD6F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g2}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#2FD6F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g3}}</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="#2FD6F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{hc_g4}}</li>
         </ul>
         <p class="hcard-verdict">{{hc_good_verdict}}</p>
       </article>
@@ -125,6 +139,13 @@
 <section class="record" id="record"><div class="wrap record-intro">
   <h2>{{hero_support}}</h2>
   <p class="lead">{{lead_hero}}</p>
+</div>
+<div class="wrap">
+  <ol class="seal-steps">
+    <li><h3>{{st1_h}}</h3><p>{{st1_p}}</p></li>
+    <li class="on-chain"><h3>{{st2_h}}</h3><p>{{st2_p}}</p></li>
+    <li><h3>{{st3_h}}</h3><p>{{st3_p}}</p></li>
+  </ol>
 </div>
 <div class="wrap record-grid">
   <div>
@@ -181,7 +202,7 @@
         </div>
         <div class="kp-box">
           <b class="kp-n n3">{{kp_options}}</b>
-          <ul class="kp-opts"><li>{{kp_o1}}</li><li class="on"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{kp_o2}}<span class="sr-only"> ({{kp_chosen}})</span></li><li>{{kp_o3}}</li></ul>
+          <ul class="kp-opts"><li>{{kp_o1}}</li><li class="on"><svg viewBox="0 0 16 16" fill="none" stroke="#2FD6F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>{{kp_o2}}<span class="sr-only"> ({{kp_chosen}})</span></li><li>{{kp_o3}}</li></ul>
           <p class="kp-data"><span>{{kp_d1}}</span><span>{{kp_d2}}</span><span>{{kp_d3}}</span></p>
         </div>
         <div class="kp-box wide">
@@ -222,8 +243,19 @@
         <p class="paper-id">DP-0147 · {{example_dept}}</p>
         <ul class="paper-meta">
           <li><span>{{field_status}}</span> {{status_open}}</li>
+          <li><span>{{field_decider}}</span> {{ex_decider}}</li>
+          <li><span>{{field_accountable}}</span> {{ex_accountable}}</li>
           <li><span>{{field_owner}}</span> {{field_blank}}</li>
           <li><span>{{field_review}}</span> {{field_blank}}</li>
+        </ul>
+        <p class="paper-when">{{ai_when}}</p>
+        <ul class="paper-meta">
+          <li><span>{{field_model}}</span> {{ex_model}}</li>
+          <li><span>{{field_policy}}</span> {{ex_policy}}</li>
+          <li><span>{{field_inputs}}</span> {{ex_inputs}}</li>
+          <li><span>{{field_alts}}</span> {{ex_alts}}</li>
+          <li><span>{{field_rationale}}</span> {{ex_rationale}}</li>
+          <li><span>{{field_signoff}}</span> {{ex_signoff}}</li>
         </ul>
       </header>
       <ol class="paper-secs">
@@ -245,6 +277,9 @@
         <ul class="paper-meta">
           <li><span>{{field_review}}</span> {{field_blank}}</li>
           <li><span>{{field_author}}</span> {{field_blank}}</li>
+          <li><span>{{field_model_review}}</span> {{ex_model_review}}</li>
+          <li><span>{{field_policy_change}}</span> {{ex_policy_change}}</li>
+          <li><span>{{field_override}}</span> {{ex_override}}</li>
         </ul>
       </header>
       <ol class="paper-secs">
@@ -278,6 +313,35 @@
         <li>{{e5}}</li>
       </ul>
     </div>
+  </div>
+</div></section>
+
+<section id="deciders"><div class="wrap">
+  <div class="eyebrow">{{eyebrow_deciders}}</div>
+  <h2>{{h2_deciders}}</h2>
+  <p class="lead">{{lead_deciders}}</p>
+  <div class="decider-grid">
+    <article class="card">
+      <p class="ex">{{example_label}}</p>
+      <h3>{{dec_uses_h}}</h3>
+      <ul>
+        <li>{{dec_u1}}</li>
+        <li>{{dec_u2}}</li>
+        <li>{{dec_u3}}</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>{{dec_map_h}}</h3>
+      <ul>
+        <li>{{dec_m1}}</li>
+        <li>{{dec_m2}}</li>
+        <li>{{dec_m3}}</li>
+        <li>{{dec_m4}}</li>
+        <li>{{dec_m5}}</li>
+        <li>{{dec_m6}}</li>
+      </ul>
+      <p>{{dec_hybrid}}</p>
+    </article>
   </div>
 </div></section>
 
@@ -550,6 +614,7 @@
       <a href="#problem">{{nav_problem}}</a>
       <a href="#how">{{nav_how}}</a>
       <a href="#method">{{nav_method}}</a>
+      <a href="#deciders">{{nav_deciders}}</a>
       <a href="#graph">{{nav_graph}}</a>
       <a href="#trust">{{nav_trust}}</a>
       <a href="#pilot">{{nav_pilot}}</a>
