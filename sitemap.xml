@@ -2,21 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://joaoariedi.github.io/whyproof/</loc>
+    <loc>https://whyproof.com/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://joaoariedi.github.io/whyproof/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://joaoariedi.github.io/whyproof/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaoariedi.github.io/whyproof/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whyproof.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://whyproof.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whyproof.com/"/>
   </url>
   <url>
-    <loc>https://joaoariedi.github.io/whyproof/pt-br/</loc>
+    <loc>https://whyproof.com/pt-br/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://joaoariedi.github.io/whyproof/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://joaoariedi.github.io/whyproof/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaoariedi.github.io/whyproof/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whyproof.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://whyproof.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whyproof.com/"/>
   </url>
 </urlset>

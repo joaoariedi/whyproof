@@ -32,7 +32,7 @@ src/build.py               Writes the four pages, sitemap.xml and robots.txt
 .github/workflows/pages.yml
 ```
 
-Stylesheet, script and image paths stay relative, so a local preview works without the public host. Canonical URLs, Open Graph, `hreflang`, the sitemap and `robots.txt` use the origin in `src/site.json` (default `https://joaoariedi.github.io/whyproof`). Change that one value when a custom domain replaces GitHub Pages. There is no CNAME file.
+Stylesheet, script and image paths stay relative, so a local preview works without the public host. Canonical URLs, Open Graph, `hreflang`, the sitemap and `robots.txt` use the origin in `src/site.json` (`https://whyproof.com`). Change that one value if the public host changes. There is no CNAME file: GitHub ignores it when Pages deploys from Actions.
 
 ## Languages
 
@@ -68,18 +68,17 @@ Every pilot and contact link reads `WHYPROOF_CONTACT_EMAIL` in `assets/js/config
 
 ## GitHub Pages
 
-Pages is not turned on yet. After this workflow is on `main`:
+Settings, then Pages, has Source set to GitHub Actions. The workflow `.github/workflows/pages.yml` publishes the site on every push to `main`. It uses `actions/upload-pages-artifact` and `actions/deploy-pages`. The workflow does not change repository settings.
 
-1. Open the repository on GitHub, then Settings, then Pages.
-2. Under Build and deployment, set Source to GitHub Actions.
-3. The workflow `.github/workflows/pages.yml` publishes the site on every push to `main`. It uses `actions/upload-pages-artifact` and `actions/deploy-pages`.
-4. The project URL will be `https://joaoariedi.github.io/whyproof/`. Portuguese is at `https://joaoariedi.github.io/whyproof/pt-br/`.
+The custom domain is `whyproof.com`, set in the repository's Pages settings and verified in the account's Pages settings. `https://whyproof.com/` serves English and `https://whyproof.com/pt-br/` serves Portuguese. `www.whyproof.com` and `joaoariedi.github.io/whyproof/` redirect there.
 
-Do not add a CNAME until a domain exists. The workflow does not change repository settings.
+DNS is on Cloudflare, DNS only (not proxied), so GitHub issues the HTTPS certificate:
+
+- `whyproof.com`: the four GitHub Pages A records (`185.199.108.153` to `185.199.111.153`) and four AAAA records (`2606:50c0:8000::153` to `2606:50c0:8003::153`).
+- `www`: CNAME to `joaoariedi.github.io`.
+- `_github-pages-challenge-joaoariedi`: TXT, GitHub domain verification. Keep it.
+- The domain sends and receives no email: null MX, SPF `v=spf1 -all`, an empty DKIM key for `*._domainkey`, and DMARC `p=reject`. Replace these before setting up email on the domain.
 
 ## Before launch
 
 - Run trademark searches on the name WhyProof (it is a working name).
-- Buy a domain only when you are ready, then decide whether to add a CNAME.
-- Enable GitHub Pages as described above.
-- When the public site moves off GitHub Pages, set `origin` in `src/site.json` and regenerate the pages.
